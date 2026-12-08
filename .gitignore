@@ -1,0 +1,15 @@
+.venv/
+node_modules/
+frontend/dist/
+data/runtime/
+__pycache__/
+.pytest_cache/
+.env
+work/
+
+.env.*
+*.sqlite3
+*.pem
+*.key
+outputs/*
+!outputs/*_安装说明.txt

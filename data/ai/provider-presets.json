@@ -1,0 +1,10 @@
+[
+ {"preset_id":"openai-official","provider":"OpenAI","region":"官方直连","template":"OpenAI","docs_url":"https://developers.openai.com/api/docs/","verified_at":"2026-10-29"},
+ {"preset_id":"deepseek-official","provider":"DeepSeek","region":"官方直连","template":"DeepSeek","docs_url":"https://api-docs.deepseek.com/","verified_at":"2026-10-29"},
+ {"preset_id":"qwen-china","provider":"通义千问","region":"中国内地","template":"Qwen","overrides":{"name":"Qwen 中国内地"},"docs_url":"https://help.aliyun.com/zh/model-studio/get-api-key/","verified_at":"2026-10-29"},
+ {"preset_id":"qwen-singapore","provider":"通义千问","region":"新加坡","template":"Qwen","overrides":{"name":"Qwen 新加坡","base_url":"https://dashscope-intl.aliyuncs.com/compatible-mode/v1"},"docs_url":"https://help.aliyun.com/zh/model-studio/get-api-key/","verified_at":"2026-10-29"},
+ {"preset_id":"claude-official","provider":"Claude","region":"官方直连","template":"Claude","docs_url":"https://platform.claude.com/docs/","verified_at":"2026-10-29"},
+ {"preset_id":"gemini-official","provider":"Gemini","region":"Google AI Studio","template":"Gemini","docs_url":"https://ai.google.dev/api/","verified_at":"2026-10-29"},
+ {"preset_id":"ollama-local","provider":"Ollama","region":"本机","template":"Ollama","docs_url":"https://docs.ollama.com/api/openai-compatibility","verified_at":"2026-10-29"},
+ {"preset_id":"custom","provider":"自定义/网关","region":"手动指定","template":"Custom","requires_endpoint":true,"docs_url":"https://developers.openai.com/api/docs/","verified_at":"2026-10-29"}
+]

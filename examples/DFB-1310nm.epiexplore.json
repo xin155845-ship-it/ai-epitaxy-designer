@@ -1,0 +1,463 @@
+{
+  "format": "epitaxy-exploration-1",
+  "name": "1310nm DFB · InP/InGaAsP多量子阱",
+  "layers": [
+    {
+      "material": "InP",
+      "thickness_nm": 800.0,
+      "donors_cm3": 0.0,
+      "acceptors_cm3": 0.0,
+      "sheet_density_cm2": 0.0,
+      "grading_width_nm": 0.0,
+      "notes": "下包层。名义n型建议ND约1×10¹⁸cm⁻³；带边预览净电荷设零。层厚和组分为可编辑候选。",
+      "locked": false
+    },
+    {
+      "material": "InGaAsP [As=0.32,In=0.85]",
+      "thickness_nm": 100.0,
+      "donors_cm3": 0.0,
+      "acceptors_cm3": 0.0,
+      "sheet_density_cm2": 0.0,
+      "grading_width_nm": 0.0,
+      "notes": "下限制波导。本征近似。层厚和组分为可编辑候选。",
+      "locked": false
+    },
+    {
+      "period": {
+        "block": "b2",
+        "cycle": 1,
+        "slot": 1
+      },
+      "material": "InGaAsP [As=0.62,In=0.71]",
+      "thickness_nm": 8.0,
+      "donors_cm3": 0.0,
+      "acceptors_cm3": 0.0,
+      "sheet_density_cm2": 0.0,
+      "grading_width_nm": 0.0,
+      "notes": "有源量子阱。本征近似。层厚和组分为可编辑候选。",
+      "locked": false
+    },
+    {
+      "period": {
+        "block": "b2",
+        "cycle": 1,
+        "slot": 2
+      },
+      "material": "InGaAsP [As=0.32,In=0.85]",
+      "thickness_nm": 10.0,
+      "donors_cm3": 0.0,
+      "acceptors_cm3": 0.0,
+      "sheet_density_cm2": 0.0,
+      "grading_width_nm": 0.0,
+      "notes": "有源势垒。本征近似。层厚和组分为可编辑候选。",
+      "locked": false
+    },
+    {
+      "period": {
+        "block": "b2",
+        "cycle": 2,
+        "slot": 1
+      },
+      "material": "InGaAsP [As=0.62,In=0.71]",
+      "thickness_nm": 8.0,
+      "donors_cm3": 0.0,
+      "acceptors_cm3": 0.0,
+      "sheet_density_cm2": 0.0,
+      "grading_width_nm": 0.0,
+      "notes": "有源量子阱。本征近似。层厚和组分为可编辑候选。",
+      "locked": false
+    },
+    {
+      "period": {
+        "block": "b2",
+        "cycle": 2,
+        "slot": 2
+      },
+      "material": "InGaAsP [As=0.32,In=0.85]",
+      "thickness_nm": 10.0,
+      "donors_cm3": 0.0,
+      "acceptors_cm3": 0.0,
+      "sheet_density_cm2": 0.0,
+      "grading_width_nm": 0.0,
+      "notes": "有源势垒。本征近似。层厚和组分为可编辑候选。",
+      "locked": false
+    },
+    {
+      "period": {
+        "block": "b2",
+        "cycle": 3,
+        "slot": 1
+      },
+      "material": "InGaAsP [As=0.62,In=0.71]",
+      "thickness_nm": 8.0,
+      "donors_cm3": 0.0,
+      "acceptors_cm3": 0.0,
+      "sheet_density_cm2": 0.0,
+      "grading_width_nm": 0.0,
+      "notes": "有源量子阱。本征近似。层厚和组分为可编辑候选。",
+      "locked": false
+    },
+    {
+      "period": {
+        "block": "b2",
+        "cycle": 3,
+        "slot": 2
+      },
+      "material": "InGaAsP [As=0.32,In=0.85]",
+      "thickness_nm": 10.0,
+      "donors_cm3": 0.0,
+      "acceptors_cm3": 0.0,
+      "sheet_density_cm2": 0.0,
+      "grading_width_nm": 0.0,
+      "notes": "有源势垒。本征近似。层厚和组分为可编辑候选。",
+      "locked": false
+    },
+    {
+      "period": {
+        "block": "b2",
+        "cycle": 4,
+        "slot": 1
+      },
+      "material": "InGaAsP [As=0.62,In=0.71]",
+      "thickness_nm": 8.0,
+      "donors_cm3": 0.0,
+      "acceptors_cm3": 0.0,
+      "sheet_density_cm2": 0.0,
+      "grading_width_nm": 0.0,
+      "notes": "有源量子阱。本征近似。层厚和组分为可编辑候选。",
+      "locked": false
+    },
+    {
+      "period": {
+        "block": "b2",
+        "cycle": 4,
+        "slot": 2
+      },
+      "material": "InGaAsP [As=0.32,In=0.85]",
+      "thickness_nm": 10.0,
+      "donors_cm3": 0.0,
+      "acceptors_cm3": 0.0,
+      "sheet_density_cm2": 0.0,
+      "grading_width_nm": 0.0,
+      "notes": "有源势垒。本征近似。层厚和组分为可编辑候选。",
+      "locked": false
+    },
+    {
+      "period": {
+        "block": "b2",
+        "cycle": 5,
+        "slot": 1
+      },
+      "material": "InGaAsP [As=0.62,In=0.71]",
+      "thickness_nm": 8.0,
+      "donors_cm3": 0.0,
+      "acceptors_cm3": 0.0,
+      "sheet_density_cm2": 0.0,
+      "grading_width_nm": 0.0,
+      "notes": "有源量子阱。本征近似。层厚和组分为可编辑候选。",
+      "locked": false
+    },
+    {
+      "period": {
+        "block": "b2",
+        "cycle": 5,
+        "slot": 2
+      },
+      "material": "InGaAsP [As=0.32,In=0.85]",
+      "thickness_nm": 10.0,
+      "donors_cm3": 0.0,
+      "acceptors_cm3": 0.0,
+      "sheet_density_cm2": 0.0,
+      "grading_width_nm": 0.0,
+      "notes": "有源势垒。本征近似。层厚和组分为可编辑候选。",
+      "locked": false
+    },
+    {
+      "period": {
+        "block": "b2",
+        "cycle": 6,
+        "slot": 1
+      },
+      "material": "InGaAsP [As=0.62,In=0.71]",
+      "thickness_nm": 8.0,
+      "donors_cm3": 0.0,
+      "acceptors_cm3": 0.0,
+      "sheet_density_cm2": 0.0,
+      "grading_width_nm": 0.0,
+      "notes": "有源量子阱。本征近似。层厚和组分为可编辑候选。",
+      "locked": false
+    },
+    {
+      "period": {
+        "block": "b2",
+        "cycle": 6,
+        "slot": 2
+      },
+      "material": "InGaAsP [As=0.32,In=0.85]",
+      "thickness_nm": 10.0,
+      "donors_cm3": 0.0,
+      "acceptors_cm3": 0.0,
+      "sheet_density_cm2": 0.0,
+      "grading_width_nm": 0.0,
+      "notes": "有源势垒。本征近似。层厚和组分为可编辑候选。",
+      "locked": false
+    },
+    {
+      "period": {
+        "block": "b2",
+        "cycle": 7,
+        "slot": 1
+      },
+      "material": "InGaAsP [As=0.62,In=0.71]",
+      "thickness_nm": 8.0,
+      "donors_cm3": 0.0,
+      "acceptors_cm3": 0.0,
+      "sheet_density_cm2": 0.0,
+      "grading_width_nm": 0.0,
+      "notes": "有源量子阱。本征近似。层厚和组分为可编辑候选。",
+      "locked": false
+    },
+    {
+      "period": {
+        "block": "b2",
+        "cycle": 7,
+        "slot": 2
+      },
+      "material": "InGaAsP [As=0.32,In=0.85]",
+      "thickness_nm": 10.0,
+      "donors_cm3": 0.0,
+      "acceptors_cm3": 0.0,
+      "sheet_density_cm2": 0.0,
+      "grading_width_nm": 0.0,
+      "notes": "有源势垒。本征近似。层厚和组分为可编辑候选。",
+      "locked": false
+    },
+    {
+      "material": "InGaAsP [As=0.62,In=0.71]",
+      "thickness_nm": 8.0,
+      "donors_cm3": 0.0,
+      "acceptors_cm3": 0.0,
+      "sheet_density_cm2": 0.0,
+      "grading_width_nm": 0.0,
+      "notes": "有源量子阱。本征近似。层厚和组分为可编辑候选。",
+      "locked": false
+    },
+    {
+      "material": "InGaAsP [As=0.32,In=0.85]",
+      "thickness_nm": 100.0,
+      "donors_cm3": 0.0,
+      "acceptors_cm3": 0.0,
+      "sheet_density_cm2": 0.0,
+      "grading_width_nm": 0.0,
+      "notes": "上限制波导。本征近似。层厚和组分为可编辑候选。",
+      "locked": false
+    },
+    {
+      "material": "InP",
+      "thickness_nm": 100.0,
+      "donors_cm3": 0.0,
+      "acceptors_cm3": 0.0,
+      "sheet_density_cm2": 0.0,
+      "grading_width_nm": 0.0,
+      "notes": "光栅隔离层。本征近似。层厚和组分为可编辑候选。",
+      "locked": false
+    },
+    {
+      "material": "InGaAsP [As=0.32,In=0.85]",
+      "thickness_nm": 40.0,
+      "donors_cm3": 0.0,
+      "acceptors_cm3": 0.0,
+      "sheet_density_cm2": 0.0,
+      "grading_width_nm": 0.0,
+      "notes": "光栅耦合材料层。本征近似。层厚和组分为可编辑候选。",
+      "locked": false
+    },
+    {
+      "material": "InP",
+      "thickness_nm": 1500.0,
+      "donors_cm3": 0.0,
+      "acceptors_cm3": 0.0,
+      "sheet_density_cm2": 0.0,
+      "grading_width_nm": 0.0,
+      "notes": "上包层。名义p型建议NA约1×10¹⁸cm⁻³；带边预览净电荷设零。层厚和组分为可编辑候选。",
+      "locked": false
+    },
+    {
+      "material": "InGaAs [In=0.53]",
+      "thickness_nm": 100.0,
+      "donors_cm3": 0.0,
+      "acceptors_cm3": 0.0,
+      "sheet_density_cm2": 0.0,
+      "grading_width_nm": 0.0,
+      "notes": "接触层。名义p⁺接触建议NA约1×10¹⁹cm⁻³；带边预览净电荷设零。层厚和组分为可编辑候选。",
+      "locked": false
+    }
+  ],
+  "materials": [
+    {
+      "material": "InP",
+      "ec_ev": -4.38,
+      "gap_ev": 1.34,
+      "electron_mass": 0.08,
+      "hole_mass": 0.6,
+      "dielectric": 12.5,
+      "basis": "内置DFB候选参数，300K附近工程估值；真空能级取0eV，待实测或材料数据校准。",
+      "source_ids": [],
+      "field_evidence": {
+        "ec_ev": {
+          "kind": "estimate",
+          "source": "内置DFB工程初值",
+          "conditions": "共用近似真空参考；材料常数与带阶均待校准"
+        },
+        "gap_ev": {
+          "kind": "estimate",
+          "source": "内置DFB工程初值",
+          "conditions": "共用近似真空参考；材料常数与带阶均待校准"
+        },
+        "electron_mass": {
+          "kind": "estimate",
+          "source": "内置DFB工程初值",
+          "conditions": "共用近似真空参考；材料常数与带阶均待校准"
+        },
+        "hole_mass": {
+          "kind": "estimate",
+          "source": "内置DFB工程初值",
+          "conditions": "共用近似真空参考；材料常数与带阶均待校准"
+        },
+        "dielectric": {
+          "kind": "estimate",
+          "source": "内置DFB工程初值",
+          "conditions": "共用近似真空参考；材料常数与带阶均待校准"
+        }
+      }
+    },
+    {
+      "material": "InGaAsP [As=0.32,In=0.85]",
+      "ec_ev": -4.47,
+      "gap_ev": 1.13,
+      "electron_mass": 0.07,
+      "hole_mass": 0.55,
+      "dielectric": 13.0,
+      "basis": "内置DFB候选参数，300K附近工程估值；真空能级取0eV，待实测或材料数据校准。",
+      "source_ids": [],
+      "field_evidence": {
+        "ec_ev": {
+          "kind": "estimate",
+          "source": "内置DFB工程初值",
+          "conditions": "共用近似真空参考；材料常数与带阶均待校准"
+        },
+        "gap_ev": {
+          "kind": "estimate",
+          "source": "内置DFB工程初值",
+          "conditions": "共用近似真空参考；材料常数与带阶均待校准"
+        },
+        "electron_mass": {
+          "kind": "estimate",
+          "source": "内置DFB工程初值",
+          "conditions": "共用近似真空参考；材料常数与带阶均待校准"
+        },
+        "hole_mass": {
+          "kind": "estimate",
+          "source": "内置DFB工程初值",
+          "conditions": "共用近似真空参考；材料常数与带阶均待校准"
+        },
+        "dielectric": {
+          "kind": "estimate",
+          "source": "内置DFB工程初值",
+          "conditions": "共用近似真空参考；材料常数与带阶均待校准"
+        }
+      }
+    },
+    {
+      "material": "InGaAsP [As=0.62,In=0.71]",
+      "ec_ev": -4.54,
+      "gap_ev": 0.95,
+      "electron_mass": 0.05,
+      "hole_mass": 0.5,
+      "dielectric": 13.8,
+      "basis": "内置DFB候选参数，300K附近工程估值；真空能级取0eV，待实测或材料数据校准。",
+      "source_ids": [],
+      "field_evidence": {
+        "ec_ev": {
+          "kind": "estimate",
+          "source": "内置DFB工程初值",
+          "conditions": "共用近似真空参考；材料常数与带阶均待校准"
+        },
+        "gap_ev": {
+          "kind": "estimate",
+          "source": "内置DFB工程初值",
+          "conditions": "共用近似真空参考；材料常数与带阶均待校准"
+        },
+        "electron_mass": {
+          "kind": "estimate",
+          "source": "内置DFB工程初值",
+          "conditions": "共用近似真空参考；材料常数与带阶均待校准"
+        },
+        "hole_mass": {
+          "kind": "estimate",
+          "source": "内置DFB工程初值",
+          "conditions": "共用近似真空参考；材料常数与带阶均待校准"
+        },
+        "dielectric": {
+          "kind": "estimate",
+          "source": "内置DFB工程初值",
+          "conditions": "共用近似真空参考；材料常数与带阶均待校准"
+        }
+      }
+    },
+    {
+      "material": "InGaAs [In=0.53]",
+      "ec_ev": -4.67,
+      "gap_ev": 0.75,
+      "electron_mass": 0.043,
+      "hole_mass": 0.45,
+      "dielectric": 13.9,
+      "basis": "内置DFB候选参数，300K附近工程估值；真空能级取0eV，待实测或材料数据校准。",
+      "source_ids": [],
+      "field_evidence": {
+        "ec_ev": {
+          "kind": "estimate",
+          "source": "内置DFB工程初值",
+          "conditions": "共用近似真空参考；材料常数与带阶均待校准"
+        },
+        "gap_ev": {
+          "kind": "estimate",
+          "source": "内置DFB工程初值",
+          "conditions": "共用近似真空参考；材料常数与带阶均待校准"
+        },
+        "electron_mass": {
+          "kind": "estimate",
+          "source": "内置DFB工程初值",
+          "conditions": "共用近似真空参考；材料常数与带阶均待校准"
+        },
+        "hole_mass": {
+          "kind": "estimate",
+          "source": "内置DFB工程初值",
+          "conditions": "共用近似真空参考；材料常数与带阶均待校准"
+        },
+        "dielectric": {
+          "kind": "estimate",
+          "source": "内置DFB工程初值",
+          "conditions": "共用近似真空参考；材料常数与带阶均待校准"
+        }
+      }
+    }
+  ],
+  "dz_nm": 0.5,
+  "states": 4,
+  "temperature_k": 300.0,
+  "left_potential_v": 0.0,
+  "right_potential_v": 0.0,
+  "assumptions": [
+    "1310nm为设计目标。一维生长方向能带计算不能验证激射波长、阈值或单模性能。",
+    "采用InP(001)、8个量子阱、7个内部势垒。名义掺杂在层备注中；此带边预览采用电中性近似（净电荷输入为0）。",
+    "光栅沿腔长方向，一阶布拉格关系λ=2n_effΛ。候选周期201.54nm；未指定时按n_eff=3.25估算。光栅齿不计为外延层。",
+    "有源层几何起点参考Duprez等的1310nm混合集成结构表1。此处改用InP基埋入光栅结构；外延组分、上下包层和光栅几何为设计假设。https://doi.org/10.1364/OE.23.008489",
+    "p侧光栅材料层和隔离层的排列参考JP4652765B2。耦合强度和有效折射率需另行计算。https://patents.google.com/patent/JP4652765B2/en",
+    "组分分别表示III族中的In与V族中的As，另一组元取补数。全结构有限域基态可能位于接触层，激光增益需要有源区及注入模型。",
+    "AI候选：所有未与原文逐项核验的数值均按建议/估算处理，用户确认后使用；不保证实验精度。",
+    "仿真默认：未提供时300K、两端0V、6个有限域态、0.2nm或按计算域调整的网格；固定电荷未自洽。",
+    "演示模型统一采用无面电荷的突变界面。"
+  ],
+  "source_ids": []
+}

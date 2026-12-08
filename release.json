@@ -1,0 +1,7 @@
+{
+  "version": "0.13.1",
+  "schema_version": "1.2",
+  "installer_filename": "AI_Epitaxy_Designer_Native_Setup_v0.13.1_x64.exe",
+  "source_filename": "AI_Epitaxy_Designer_v0.13.1.zip",
+  "minimum_windows_build": 19041
+}

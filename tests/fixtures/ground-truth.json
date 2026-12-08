@@ -1,0 +1,21 @@
+{
+  "notice": "合成测试样本，仅用于契约和人工校准验证；未测真实识别准确率",
+  "cases": {
+    "scaled": {
+      "well_count": 1,
+      "width_nm": 8,
+      "height_ev": 0.24
+    },
+    "unscaled": {
+      "well_count": 1,
+      "width_nm": null,
+      "height_ev": null
+    },
+    "blurred": {
+      "required": "保留不确定性"
+    },
+    "wrong-label": {
+      "required": "拒绝负厚度，不自动修正"
+    }
+  }
+}

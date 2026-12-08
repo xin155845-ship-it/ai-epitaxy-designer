@@ -1,0 +1,1768 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "fujitsu1997",
+      "title": "GaAs Device Technologies for Wireless Communication",
+      "url": "https://amsacta.unibo.it/1201/1/GAAS_97_010.pdf",
+      "locator": "§3 HEMT、HBT；图1、图3",
+      "evidence_basis": "原始作者会议论文，已读相关结构段；支持AlGaAs/InGaAs/GaAs沟道和InGaP/GaAs HBT功能层，不支持本库未知参数。",
+      "supports": [
+        "gaas_modulation_hemt"
+      ]
+    },
+    {
+      "id": "gaox_sbd2025",
+      "title": "kV-Class β-Ga2O3 Trench Schottky Barrier Diodes: Double Drift Layer Design and Breakdown Analysis",
+      "url": "https://csmantech.org/wp-content/uploads/2025/05/8A.2-Final.2025.pdf",
+      "locator": "Device fabrication段；图1单/双漂移层",
+      "evidence_basis": "Bristol原始会议研究稿，已读器件结构；支持β-Ga2O3衬底/漂移层与双漂移层变体。",
+      "supports": [
+        "gaox_double_drift"
+      ]
+    },
+    {
+      "id": "ingaaspd2025",
+      "title": "High-Speed and Broadband InGaAs/InP Photodiode with InGaAsP Graded Bandgap Layers",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12074440/",
+      "locator": "§2 Methods，图1；§3表1",
+      "evidence_basis": "公开资料中的材料体系与器件架构；尺寸与工况以原文为准。",
+      "supports": [
+        "inp_graded_pd"
+      ]
+    },
+    {
+      "id": "led2013",
+      "title": "Effect of Same-Temperature GaN Cap Layer on the InGaN/GaN Multiquantum Well of Green Light-Emitting Diode on Silicon Substrate",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3867827/",
+      "locator": "§2 Experiment；图1",
+      "evidence_basis": "原始研究已读相关段；支持Si/AlN-AlGaN应力层/n-GaN/预应变层/InGaN-GaN周期/p-GaN。",
+      "supports": [
+        "gan_ingan_led"
+      ]
+    },
+    {
+      "id": "nbn2014",
+      "title": "Performance limits of the mid-wave InAsSb/AlAsSb nBn HOT infrared detector",
+      "url": "https://link.springer.com/article/10.1007/s11082-013-9849-z",
+      "locator": "器件结构和模型部分；nBn InAsSb/AlAsSb",
+      "evidence_basis": "原始理论分析，已读结构相关内容；支持n吸收体/AlAsSb势垒/n接触层，不支持本软件计算暗电流。",
+      "supports": [
+        "gasb_nbn"
+      ]
+    },
+    {
+      "id": "nextnano_dqw",
+      "title": "Double quantum well — nextnano++ official tutorial",
+      "url": "https://www.nextnano.com/docu/nextnanoplus/latest/tutorials/vacuum_double_well.html",
+      "locator": "Structure；barrier-width examples",
+      "evidence_basis": "求解器供应商一手教程，已读层序；支持GaAs/AlGaAs双阱教学架构，不是实验校准。本库尺寸均明确为教学选择。",
+      "supports": [
+        "demo_gaas_double_well",
+        "demo_gaas_asymmetric_well"
+      ]
+    },
+    {
+      "id": "nextnano_sl",
+      "title": "Multiple quantum wells and finite superlattices — nextnano++ official example",
+      "url": "https://www.nextnano.com/docu/nextnanoplus/latest/examples/superlattice_finite_GaAs_AlGaAs.html",
+      "locator": "Structure；Ground state energies",
+      "evidence_basis": "一手教程已读；支持有限GaAs/AlGaAs周期与多阱架构。单阱、三阱为该族受限数量实例；不声称器件功能。",
+      "supports": [
+        "demo_gaas_single_well",
+        "demo_gaas_triple_well",
+        "demo_gaas_finite_sl",
+        "demo_gaas_shallow_well"
+      ]
+    },
+    {
+      "id": "nist2024",
+      "title": "Heterogeneously Integrated AlGaAs/GaAs Photodiodes on Tantala Waveguides",
+      "url": "https://tf.nist.gov/general/pdf/3287.pdf",
+      "locator": "§II Device Design；外延层结构",
+      "evidence_basis": "公开资料中的材料体系与器件架构；尺寸与工况以原文为准。",
+      "supports": [
+        "gaas_pin_detector"
+      ]
+    },
+    {
+      "id": "qcl2017",
+      "title": "InGaAs/InAlAs Quantum Cascade Lasers Grown by using Metal-organic Vapor-phase Epitaxy",
+      "url": "https://www.e-asct.org/journal/view.html?uid=111&vmd=Full",
+      "locator": "§II Experimental Procedure；图1",
+      "evidence_basis": "原始研究已读相关段；支持InP基InGaAs/InAlAs注入区/有源区级联，不将一对材料简化为完整激光周期。",
+      "supports": [
+        "inp_qcl"
+      ]
+    },
+    {
+      "id": "t2sl_nu",
+      "title": "Type-II Superlattice Based Infrared Detectors — Northwestern CQD",
+      "url": "http://cqd.eecs.northwestern.edu/research/type2.php",
+      "locator": "Type-II结构、M结构示意、双色探测段",
+      "evidence_basis": "一手研究机构技术页面，已读相关段；支持InAs/GaSb周期与隔离势垒设计族，不证明本库具体波段或周期参数。",
+      "supports": [
+        "gasb_m_superlattice"
+      ]
+    },
+    {
+      "id": "ut_rtd",
+      "title": "Chapter 4 — AlAs/GaAs Double Barrier Resonant Tunneling Diodes",
+      "url": "https://weewave.mer.utexas.edu/MED_files/Former_Students/thesis_dssrtns/Tsao_A_diss/ch4.pdf",
+      "locator": "Chapter4 §4.2；图4.1（原文p46，PDF第2页）；图4.8",
+      "evidence_basis": "UT Austin原始学位研究章节，已读§4.2与图4.1文字；明确GaAs量子阱夹在两层AlAs势垒之间，两侧GaAs接触/隔离区。",
+      "supports": [
+        "gaas_rtd"
+      ]
+    },
+    {
+      "id": "vcsel2014",
+      "title": "Integrated Duo Wavelength VCSEL Using an Electrically Pumped GaInAs/AlGaAs 980nm Cavity at the Bottom and an Optically Pumped GaInAs/AlGaInAs 1550nm Cavity on the Top",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4897400/",
+      "locator": "§2 Proposed Dual Cavity VCSEL Structure；Abstract中980nm有源材料",
+      "evidence_basis": "原始理论设计已读相关段；支持DBR—MQW—DBR及InGaAs应变阱架构，不代表已制造单腔器件。",
+      "supports": [
+        "gaas_vcsel",
+        "gaas_dbr"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "demo_gaas_single_well",
+      "name": "GaAs/AlGaAs单量子阱教学",
+      "family": "砷化镓",
+      "device": "一维量子教学",
+      "description": "零掺杂、无固定面电荷的GaAs/AlGaAs一维教学结构；仅用于受限模型的能带和束缚态比较。",
+      "model_scope": "quantum_demo",
+      "substrate": "GaAs (001)",
+      "blocks": [
+        {
+          "id": "stack",
+          "label": "功能层（+z）",
+          "repeat": 1,
+          "layers": [
+            {
+              "id": "stack_l1",
+              "role": "势垒",
+              "material": "AlGaAs",
+              "thickness_nm": 20,
+              "composition": {
+                "Al": 0.25
+              },
+              "donors_cm3": 0,
+              "acceptors_cm3": 0,
+              "interface_after": null,
+              "notes": "教学假设；非实验层参数"
+            },
+            {
+              "id": "stack_l2",
+              "role": "量子阱",
+              "material": "GaAs",
+              "thickness_nm": 8,
+              "composition": {},
+              "donors_cm3": 0,
+              "acceptors_cm3": 0,
+              "interface_after": null,
+              "notes": "教学假设；非实验层参数"
+            },
+            {
+              "id": "stack_l3",
+              "role": "势垒",
+              "material": "AlGaAs",
+              "thickness_nm": 20,
+              "composition": {
+                "Al": 0.25
+              },
+              "donors_cm3": 0,
+              "acceptors_cm3": 0,
+              "interface_after": null,
+              "notes": "教学假设；非实验层参数"
+            }
+          ]
+        }
+      ],
+      "assumptions": [
+        "所有厚度、Al组分和周期数均为本库明确选择的教学假设，未声称复现来源器件。",
+        "300K；无应变；施主/受主均设0；无固定界面电荷；使用当前已验证band_edges模式。",
+        "假设GaAs (001)衬底取向；用于当前求解器支持的演示坐标。"
+      ],
+      "limitations": [
+        "只能计算当前支持的一维有效质量能带/束缚态；不预测电流、隧穿I-V、增益、发光波长或器件性能。",
+        "有限边界与截断势垒会影响能级，需网格和域长收敛检查。"
+      ],
+      "source_ids": [
+        "nextnano_sl"
+      ]
+    },
+    {
+      "id": "demo_gaas_double_well",
+      "name": "GaAs/AlGaAs对称双量子阱教学",
+      "family": "砷化镓",
+      "device": "一维量子教学",
+      "description": "零掺杂、无固定面电荷的GaAs/AlGaAs一维教学结构；仅用于受限模型的能带和束缚态比较。",
+      "model_scope": "quantum_demo",
+      "substrate": "GaAs (001)",
+      "blocks": [
+        {
+          "id": "stack",
+          "label": "功能层（+z）",
+          "repeat": 1,
+          "layers": [
+            {
+              "id": "stack_l1",
+              "role": "势垒",
+              "material": "AlGaAs",
+              "thickness_nm": 20,
+              "composition": {
+                "Al": 0.25
+              },
+              "donors_cm3": 0,
+              "acceptors_cm3": 0,
+              "interface_after": null,
+              "notes": "教学假设；非实验层参数"
+            },
+            {
+              "id": "stack_l2",
+              "role": "量子阱",
+              "material": "GaAs",
+              "thickness_nm": 6,
+              "composition": {},
+              "donors_cm3": 0,
+              "acceptors_cm3": 0,
+              "interface_after": null,
+              "notes": "教学假设；非实验层参数"
+            },
+            {
+              "id": "stack_l3",
+              "role": "势垒",
+              "material": "AlGaAs",
+              "thickness_nm": 3,
+              "composition": {
+                "Al": 0.25
+              },
+              "donors_cm3": 0,
+              "acceptors_cm3": 0,
+              "interface_after": null,
+              "notes": "教学假设；非实验层参数"
+            },
+            {
+              "id": "stack_l4",
+              "role": "量子阱",
+              "material": "GaAs",
+              "thickness_nm": 6,
+              "composition": {},
+              "donors_cm3": 0,
+              "acceptors_cm3": 0,
+              "interface_after": null,
+              "notes": "教学假设；非实验层参数"
+            },
+            {
+              "id": "stack_l5",
+              "role": "势垒",
+              "material": "AlGaAs",
+              "thickness_nm": 20,
+              "composition": {
+                "Al": 0.25
+              },
+              "donors_cm3": 0,
+              "acceptors_cm3": 0,
+              "interface_after": null,
+              "notes": "教学假设；非实验层参数"
+            }
+          ]
+        }
+      ],
+      "assumptions": [
+        "所有厚度、Al组分和周期数均为本库明确选择的教学假设，未声称复现来源器件。",
+        "300K；无应变；施主/受主均设0；无固定界面电荷；使用当前已验证band_edges模式。",
+        "假设GaAs (001)衬底取向；用于当前求解器支持的演示坐标。"
+      ],
+      "limitations": [
+        "只能计算当前支持的一维有效质量能带/束缚态；不预测电流、隧穿I-V、增益、发光波长或器件性能。",
+        "有限边界与截断势垒会影响能级，需网格和域长收敛检查。"
+      ],
+      "source_ids": [
+        "nextnano_dqw"
+      ]
+    },
+    {
+      "id": "demo_gaas_asymmetric_well",
+      "name": "GaAs/AlGaAs非对称双阱教学",
+      "family": "砷化镓",
+      "device": "一维量子教学",
+      "description": "零掺杂、无固定面电荷的GaAs/AlGaAs一维教学结构；仅用于受限模型的能带和束缚态比较。",
+      "model_scope": "quantum_demo",
+      "substrate": "GaAs (001)",
+      "blocks": [
+        {
+          "id": "stack",
+          "label": "功能层（+z）",
+          "repeat": 1,
+          "layers": [
+            {
+              "id": "stack_l1",
+              "role": "势垒",
+              "material": "AlGaAs",
+              "thickness_nm": 20,
+              "composition": {
+                "Al": 0.25
+              },
+              "donors_cm3": 0,
+              "acceptors_cm3": 0,
+              "interface_after": null,
+              "notes": "教学假设；非实验层参数"
+            },
+            {
+              "id": "stack_l2",
+              "role": "量子阱",
+              "material": "GaAs",
+              "thickness_nm": 5,
+              "composition": {},
+              "donors_cm3": 0,
+              "acceptors_cm3": 0,
+              "interface_after": null,
+              "notes": "教学假设；非实验层参数"
+            },
+            {
+              "id": "stack_l3",
+              "role": "势垒",
+              "material": "AlGaAs",
+              "thickness_nm": 3,
+              "composition": {
+                "Al": 0.25
+              },
+              "donors_cm3": 0,
+              "acceptors_cm3": 0,
+              "interface_after": null,
+              "notes": "教学假设；非实验层参数"
+            },
+            {
+              "id": "stack_l4",
+              "role": "量子阱",
+              "material": "GaAs",
+              "thickness_nm": 9,
+              "composition": {},
+              "donors_cm3": 0,
+              "acceptors_cm3": 0,
+              "interface_after": null,
+              "notes": "教学假设；非实验层参数"
+            },
+            {
+              "id": "stack_l5",
+              "role": "势垒",
+              "material": "AlGaAs",
+              "thickness_nm": 20,
+              "composition": {
+                "Al": 0.25
+              },
+              "donors_cm3": 0,
+              "acceptors_cm3": 0,
+              "interface_after": null,
+              "notes": "教学假设；非实验层参数"
+            }
+          ]
+        }
+      ],
+      "assumptions": [
+        "所有厚度、Al组分和周期数均为本库明确选择的教学假设，未声称复现来源器件。",
+        "300K；无应变；施主/受主均设0；无固定界面电荷；使用当前已验证band_edges模式。",
+        "假设GaAs (001)衬底取向；用于当前求解器支持的演示坐标。"
+      ],
+      "limitations": [
+        "只能计算当前支持的一维有效质量能带/束缚态；不预测电流、隧穿I-V、增益、发光波长或器件性能。",
+        "有限边界与截断势垒会影响能级，需网格和域长收敛检查。"
+      ],
+      "source_ids": [
+        "nextnano_dqw"
+      ]
+    },
+    {
+      "id": "demo_gaas_triple_well",
+      "name": "GaAs/AlGaAs三量子阱教学",
+      "family": "砷化镓",
+      "device": "一维量子教学",
+      "description": "零掺杂、无固定面电荷的GaAs/AlGaAs一维教学结构；仅用于受限模型的能带和束缚态比较。",
+      "model_scope": "quantum_demo",
+      "substrate": "GaAs (001)",
+      "blocks": [
+        {
+          "id": "stack",
+          "label": "功能层（+z）",
+          "repeat": 1,
+          "layers": [
+            {
+              "id": "stack_l1",
+              "role": "势垒",
+              "material": "AlGaAs",
+              "thickness_nm": 20,
+              "composition": {
+                "Al": 0.25
+              },
+              "donors_cm3": 0,
+              "acceptors_cm3": 0,
+              "interface_after": null,
+              "notes": "教学假设；非实验层参数"
+            },
+            {
+              "id": "stack_l2",
+              "role": "量子阱",
+              "material": "GaAs",
+              "thickness_nm": 6,
+              "composition": {},
+              "donors_cm3": 0,
+              "acceptors_cm3": 0,
+              "interface_after": null,
+              "notes": "教学假设；非实验层参数"
+            },
+            {
+              "id": "stack_l3",
+              "role": "势垒",
+              "material": "AlGaAs",
+              "thickness_nm": 4,
+              "composition": {
+                "Al": 0.25
+              },
+              "donors_cm3": 0,
+              "acceptors_cm3": 0,
+              "interface_after": null,
+              "notes": "教学假设；非实验层参数"
+            },
+            {
+              "id": "stack_l4",
+              "role": "量子阱",
+              "material": "GaAs",
+              "thickness_nm": 6,
+              "composition": {},
+              "donors_cm3": 0,
+              "acceptors_cm3": 0,
+              "interface_after": null,
+              "notes": "教学假设；非实验层参数"
+            },
+            {
+              "id": "stack_l5",
+              "role": "势垒",
+              "material": "AlGaAs",
+              "thickness_nm": 4,
+              "composition": {
+                "Al": 0.25
+              },
+              "donors_cm3": 0,
+              "acceptors_cm3": 0,
+              "interface_after": null,
+              "notes": "教学假设；非实验层参数"
+            },
+            {
+              "id": "stack_l6",
+              "role": "量子阱",
+              "material": "GaAs",
+              "thickness_nm": 6,
+              "composition": {},
+              "donors_cm3": 0,
+              "acceptors_cm3": 0,
+              "interface_after": null,
+              "notes": "教学假设；非实验层参数"
+            },
+            {
+              "id": "stack_l7",
+              "role": "势垒",
+              "material": "AlGaAs",
+              "thickness_nm": 20,
+              "composition": {
+                "Al": 0.25
+              },
+              "donors_cm3": 0,
+              "acceptors_cm3": 0,
+              "interface_after": null,
+              "notes": "教学假设；非实验层参数"
+            }
+          ]
+        }
+      ],
+      "assumptions": [
+        "所有厚度、Al组分和周期数均为本库明确选择的教学假设，未声称复现来源器件。",
+        "300K；无应变；施主/受主均设0；无固定界面电荷；使用当前已验证band_edges模式。",
+        "假设GaAs (001)衬底取向；用于当前求解器支持的演示坐标。"
+      ],
+      "limitations": [
+        "只能计算当前支持的一维有效质量能带/束缚态；不预测电流、隧穿I-V、增益、发光波长或器件性能。",
+        "有限边界与截断势垒会影响能级，需网格和域长收敛检查。"
+      ],
+      "source_ids": [
+        "nextnano_sl"
+      ]
+    },
+    {
+      "id": "demo_gaas_finite_sl",
+      "name": "GaAs/AlGaAs有限超晶格教学",
+      "family": "砷化镓",
+      "device": "一维量子教学",
+      "description": "零掺杂、无固定面电荷的GaAs/AlGaAs一维教学结构；仅用于受限模型的能带和束缚态比较。",
+      "model_scope": "quantum_demo",
+      "substrate": "GaAs (001)",
+      "blocks": [
+        {
+          "id": "left",
+          "label": "左端势垒",
+          "repeat": 1,
+          "layers": [
+            {
+              "id": "left_l1",
+              "role": "势垒",
+              "material": "AlGaAs",
+              "thickness_nm": 20,
+              "composition": {
+                "Al": 0.25
+              },
+              "donors_cm3": 0,
+              "acceptors_cm3": 0,
+              "interface_after": null,
+              "notes": "教学假设；非实验层参数"
+            }
+          ]
+        },
+        {
+          "id": "period",
+          "label": "阱/垒周期",
+          "repeat": 4,
+          "layers": [
+            {
+              "id": "period_l1",
+              "role": "量子阱",
+              "material": "GaAs",
+              "thickness_nm": 4,
+              "composition": {},
+              "donors_cm3": 0,
+              "acceptors_cm3": 0,
+              "interface_after": null,
+              "notes": "教学假设；非实验层参数"
+            },
+            {
+              "id": "period_l2",
+              "role": "势垒",
+              "material": "AlGaAs",
+              "thickness_nm": 4,
+              "composition": {
+                "Al": 0.25
+              },
+              "donors_cm3": 0,
+              "acceptors_cm3": 0,
+              "interface_after": null,
+              "notes": "教学假设；非实验层参数"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "label": "右端势垒",
+          "repeat": 1,
+          "layers": [
+            {
+              "id": "right_l1",
+              "role": "势垒",
+              "material": "AlGaAs",
+              "thickness_nm": 20,
+              "composition": {
+                "Al": 0.25
+              },
+              "donors_cm3": 0,
+              "acceptors_cm3": 0,
+              "interface_after": null,
+              "notes": "教学假设；非实验层参数"
+            }
+          ]
+        }
+      ],
+      "assumptions": [
+        "所有厚度、Al组分和周期数均为本库明确选择的教学假设，未声称复现来源器件。",
+        "300K；无应变；施主/受主均设0；无固定界面电荷；使用当前已验证band_edges模式。",
+        "假设GaAs (001)衬底取向；用于当前求解器支持的演示坐标。"
+      ],
+      "limitations": [
+        "只能计算当前支持的一维有效质量能带/束缚态；不预测电流、隧穿I-V、增益、发光波长或器件性能。",
+        "有限边界与截断势垒会影响能级，需网格和域长收敛检查。"
+      ],
+      "source_ids": [
+        "nextnano_sl"
+      ]
+    },
+    {
+      "id": "demo_gaas_shallow_well",
+      "name": "GaAs/AlGaAs浅势垒单阱教学",
+      "family": "砷化镓",
+      "device": "一维量子教学",
+      "description": "零掺杂、无固定面电荷的GaAs/AlGaAs一维教学结构；仅用于受限模型的能带和束缚态比较。",
+      "model_scope": "quantum_demo",
+      "substrate": "GaAs (001)",
+      "blocks": [
+        {
+          "id": "stack",
+          "label": "功能层（+z）",
+          "repeat": 1,
+          "layers": [
+            {
+              "id": "stack_l1",
+              "role": "势垒",
+              "material": "AlGaAs",
+              "thickness_nm": 25,
+              "composition": {
+                "Al": 0.12
+              },
+              "donors_cm3": 0,
+              "acceptors_cm3": 0,
+              "interface_after": null,
+              "notes": "教学假设；非实验层参数"
+            },
+            {
+              "id": "stack_l2",
+              "role": "量子阱",
+              "material": "GaAs",
+              "thickness_nm": 12,
+              "composition": {},
+              "donors_cm3": 0,
+              "acceptors_cm3": 0,
+              "interface_after": null,
+              "notes": "教学假设；非实验层参数"
+            },
+            {
+              "id": "stack_l3",
+              "role": "势垒",
+              "material": "AlGaAs",
+              "thickness_nm": 25,
+              "composition": {
+                "Al": 0.12
+              },
+              "donors_cm3": 0,
+              "acceptors_cm3": 0,
+              "interface_after": null,
+              "notes": "教学假设；非实验层参数"
+            }
+          ]
+        }
+      ],
+      "assumptions": [
+        "所有厚度、Al组分和周期数均为本库明确选择的教学假设，未声称复现来源器件。",
+        "300K；无应变；施主/受主均设0；无固定界面电荷；使用当前已验证band_edges模式。",
+        "假设GaAs (001)衬底取向；用于当前求解器支持的演示坐标。"
+      ],
+      "limitations": [
+        "只能计算当前支持的一维有效质量能带/束缚态；不预测电流、隧穿I-V、增益、发光波长或器件性能。",
+        "有限边界与截断势垒会影响能级，需网格和域长收敛检查。"
+      ],
+      "source_ids": [
+        "nextnano_sl"
+      ]
+    },
+    {
+      "id": "gaas_rtd",
+      "name": "GaAs/AlAs双势垒RTD架构",
+      "family": "砷化镓",
+      "device": "RTD",
+      "description": "按UT Austin原始学位研究的双AlAs势垒/GaAs阱架构；接触和隔离区保留待填尺寸与掺杂。结构可编辑，不提供RTD输运计算。",
+      "model_scope": "structure_only",
+      "substrate": "GaAs",
+      "blocks": [
+        {
+          "id": "stack",
+          "label": "功能层（+z）",
+          "repeat": 1,
+          "layers": [
+            {
+              "id": "stack_l1",
+              "role": "n接触",
+              "material": "GaAs",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "stack_l2",
+              "role": "隔离",
+              "material": "GaAs",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "stack_l3",
+              "role": "隧穿势垒1",
+              "material": "AlAs",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "stack_l4",
+              "role": "量子阱",
+              "material": "GaAs",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "stack_l5",
+              "role": "隧穿势垒2",
+              "material": "AlAs",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "stack_l6",
+              "role": "隔离",
+              "material": "GaAs",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "stack_l7",
+              "role": "n接触",
+              "material": "GaAs",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            }
+          ]
+        }
+      ],
+      "assumptions": [
+        "这是可编辑的结构架构示例，尺寸及掺杂未从对应器件独立核实时保持空值。",
+        "衬底仅作蓝图元信息，不自动计入数值网格；金属接触及横向图形不作为均匀外延层。"
+      ],
+      "limitations": [
+        "仅用于结构编辑；未建模材料常数、应变、缺陷、光场及器件输运，不能计算效率、增益、击穿或暗电流。"
+      ],
+      "source_ids": [
+        "ut_rtd"
+      ]
+    },
+    {
+      "id": "gaas_modulation_hemt",
+      "name": "GaAs/AlGaAs调制掺杂异质结",
+      "family": "砷化镓",
+      "device": "HEMT",
+      "description": "从衬底侧向表面按+z排列的功能层蓝图；未知尺寸、组分和掺杂保留待填。",
+      "model_scope": "structure_only",
+      "substrate": "GaAs",
+      "blocks": [
+        {
+          "id": "stack",
+          "label": "功能层（+z）",
+          "repeat": 1,
+          "layers": [
+            {
+              "id": "stack_l1",
+              "role": "缓冲/沟道",
+              "material": "GaAs",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "stack_l2",
+              "role": "隔离",
+              "material": "AlGaAs",
+              "thickness_nm": null,
+              "composition": {
+                "Al": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "stack_l3",
+              "role": "n供电子",
+              "material": "AlGaAs",
+              "thickness_nm": null,
+              "composition": {
+                "Al": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "stack_l4",
+              "role": "接触",
+              "material": "GaAs",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            }
+          ]
+        }
+      ],
+      "assumptions": [
+        "这是可编辑的结构架构示例，尺寸及掺杂未从对应器件独立核实时保持空值。",
+        "衬底仅作蓝图元信息，不自动计入数值网格；金属接触及横向图形不作为均匀外延层。"
+      ],
+      "limitations": [
+        "仅用于结构编辑；未建模材料常数、应变、缺陷、光场及器件输运，不能计算效率、增益、击穿或暗电流。"
+      ],
+      "source_ids": [
+        "fujitsu1997"
+      ]
+    },
+    {
+      "id": "gaas_vcsel",
+      "name": "GaAs基InGaAs量子阱VCSEL架构",
+      "family": "砷化镓",
+      "device": "VCSEL",
+      "description": "从原始理论双腔文献抽取单个980nm腔的结构族；周期默认1用于编辑，未声称光学反射率或共振。",
+      "model_scope": "structure_only",
+      "substrate": "GaAs",
+      "blocks": [
+        {
+          "id": "bottom",
+          "label": "下DBR周期（数量待填）",
+          "repeat": 1,
+          "layers": [
+            {
+              "id": "bottom_l1",
+              "role": "高折射率镜层",
+              "material": "GaAs",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "bottom_l2",
+              "role": "低折射率镜层",
+              "material": "AlGaAs",
+              "thickness_nm": null,
+              "composition": {
+                "Al": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "id": "cavity",
+          "label": "下波导",
+          "repeat": 1,
+          "layers": [
+            {
+              "id": "cavity_l1",
+              "role": "下波导",
+              "material": "GaAs",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "id": "active",
+          "label": "MQW周期（数量待填）",
+          "repeat": 1,
+          "layers": [
+            {
+              "id": "active_l1",
+              "role": "应变阱",
+              "material": "InGaAs",
+              "thickness_nm": null,
+              "composition": {
+                "In": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "active_l2",
+              "role": "势垒",
+              "material": "AlGaAs",
+              "thickness_nm": null,
+              "composition": {
+                "Al": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "id": "waveguide",
+          "label": "上波导",
+          "repeat": 1,
+          "layers": [
+            {
+              "id": "waveguide_l1",
+              "role": "上波导",
+              "material": "GaAs",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "id": "top",
+          "label": "上DBR周期（数量待填）",
+          "repeat": 1,
+          "layers": [
+            {
+              "id": "top_l1",
+              "role": "低折射率镜层",
+              "material": "AlGaAs",
+              "thickness_nm": null,
+              "composition": {
+                "Al": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "top_l2",
+              "role": "高折射率镜层",
+              "material": "GaAs",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            }
+          ]
+        }
+      ],
+      "assumptions": [
+        "这是可编辑的结构架构示例，尺寸及掺杂未从对应器件独立核实时保持空值。",
+        "衬底仅作蓝图元信息，不自动计入数值网格；金属接触及横向图形不作为均匀外延层。"
+      ],
+      "limitations": [
+        "仅用于结构编辑；未建模材料常数、应变、缺陷、光场及器件输运，不能计算效率、增益、击穿或暗电流。"
+      ],
+      "source_ids": [
+        "vcsel2014"
+      ]
+    },
+    {
+      "id": "inp_qcl",
+      "name": "InP基InGaAs/InAlAs QCL级联架构",
+      "family": "磷化铟",
+      "device": "QCL",
+      "description": "表示注入/有源周期的可编辑功能框架；列出的六层为占位架构单元，必须用经核实的完整周期替换，不能称为来源35级实际层序。",
+      "model_scope": "structure_only",
+      "substrate": "InP",
+      "blocks": [
+        {
+          "id": "lower",
+          "label": "下限制/接触",
+          "repeat": 1,
+          "layers": [
+            {
+              "id": "lower_l1",
+              "role": "下限制",
+              "material": "InP",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "lower_l2",
+              "role": "下接触",
+              "material": "InGaAs",
+              "thickness_nm": null,
+              "composition": {
+                "In": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "id": "cascade",
+          "label": "一个待设计注入/有源周期",
+          "repeat": 1,
+          "layers": [
+            {
+              "id": "cascade_l1",
+              "role": "注入势垒",
+              "material": "InAlAs",
+              "thickness_nm": null,
+              "composition": {
+                "In": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "cascade_l2",
+              "role": "注入阱",
+              "material": "InGaAs",
+              "thickness_nm": null,
+              "composition": {
+                "In": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "cascade_l3",
+              "role": "耦合势垒",
+              "material": "InAlAs",
+              "thickness_nm": null,
+              "composition": {
+                "In": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "cascade_l4",
+              "role": "上激光能级阱",
+              "material": "InGaAs",
+              "thickness_nm": null,
+              "composition": {
+                "In": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "cascade_l5",
+              "role": "有源区势垒",
+              "material": "InAlAs",
+              "thickness_nm": null,
+              "composition": {
+                "In": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "cascade_l6",
+              "role": "下激光能级阱",
+              "material": "InGaAs",
+              "thickness_nm": null,
+              "composition": {
+                "In": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "id": "upper",
+          "label": "上限制/接触",
+          "repeat": 1,
+          "layers": [
+            {
+              "id": "upper_l1",
+              "role": "上接触",
+              "material": "InGaAs",
+              "thickness_nm": null,
+              "composition": {
+                "In": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "upper_l2",
+              "role": "上限制",
+              "material": "InP",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            }
+          ]
+        }
+      ],
+      "assumptions": [
+        "这是可编辑的结构架构示例，尺寸及掺杂未从对应器件独立核实时保持空值。",
+        "衬底仅作蓝图元信息，不自动计入数值网格；金属接触及横向图形不作为均匀外延层。"
+      ],
+      "limitations": [
+        "仅用于结构编辑；未建模材料常数、应变、缺陷、光场及器件输运，不能计算效率、增益、击穿或暗电流。",
+        "未提供完整声子抽取周期、能级对准及输运参数；不能计算QCL发光或阈值。"
+      ],
+      "source_ids": [
+        "qcl2017"
+      ]
+    },
+    {
+      "id": "gasb_nbn",
+      "name": "InAsSb/AlAsSb nBn势垒探测器",
+      "family": "锑化镓",
+      "device": "nBn",
+      "description": "n吸收体/势垒/n接触架构；V_Sb与V_As分别为V族子晶格分数。",
+      "model_scope": "structure_only",
+      "substrate": "GaSb",
+      "blocks": [
+        {
+          "id": "stack",
+          "label": "功能层（+z）",
+          "repeat": 1,
+          "layers": [
+            {
+              "id": "stack_l1",
+              "role": "n缓冲/下接触",
+              "material": "InAsSb",
+              "thickness_nm": null,
+              "composition": {
+                "V_Sb": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "stack_l2",
+              "role": "n吸收",
+              "material": "InAsSb",
+              "thickness_nm": null,
+              "composition": {
+                "V_Sb": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "stack_l3",
+              "role": "宽禁带势垒",
+              "material": "AlAsSb",
+              "thickness_nm": null,
+              "composition": {
+                "V_As": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "stack_l4",
+              "role": "n上接触",
+              "material": "InAsSb",
+              "thickness_nm": null,
+              "composition": {
+                "V_Sb": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            }
+          ]
+        }
+      ],
+      "assumptions": [
+        "这是可编辑的结构架构示例，尺寸及掺杂未从对应器件独立核实时保持空值。",
+        "衬底仅作蓝图元信息，不自动计入数值网格；金属接触及横向图形不作为均匀外延层。"
+      ],
+      "limitations": [
+        "仅用于结构编辑；未建模材料常数、应变、缺陷、光场及器件输运，不能计算效率、增益、击穿或暗电流。"
+      ],
+      "source_ids": [
+        "nbn2014"
+      ]
+    },
+    {
+      "id": "gan_ingan_led",
+      "name": "Si基InGaN/GaN多量子阱LED",
+      "family": "氮化镓",
+      "device": "LED",
+      "description": "从衬底侧向表面按+z排列的功能层蓝图；未知尺寸、组分和掺杂保留待填。",
+      "model_scope": "structure_only",
+      "substrate": "Si",
+      "blocks": [
+        {
+          "id": "buffer",
+          "label": "应力调控/下接触",
+          "repeat": 1,
+          "layers": [
+            {
+              "id": "buffer_l1",
+              "role": "成核",
+              "material": "AlN",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "buffer_l2",
+              "role": "应力释放",
+              "material": "AlGaN",
+              "thickness_nm": null,
+              "composition": {
+                "Al": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "buffer_l3",
+              "role": "n接触",
+              "material": "GaN",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "buffer_l4",
+              "role": "预应变释放",
+              "material": "InGaN",
+              "thickness_nm": null,
+              "composition": {
+                "In": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "id": "active",
+          "label": "MQW周期（数量待填）",
+          "repeat": 1,
+          "layers": [
+            {
+              "id": "active_l1",
+              "role": "发光阱",
+              "material": "InGaN",
+              "thickness_nm": null,
+              "composition": {
+                "In": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "active_l2",
+              "role": "保护帽层",
+              "material": "GaN",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "active_l3",
+              "role": "势垒",
+              "material": "GaN",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "id": "cap",
+          "label": "上接触",
+          "repeat": 1,
+          "layers": [
+            {
+              "id": "cap_l1",
+              "role": "p接触",
+              "material": "GaN",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            }
+          ]
+        }
+      ],
+      "assumptions": [
+        "这是可编辑的结构架构示例，尺寸及掺杂未从对应器件独立核实时保持空值。",
+        "衬底仅作蓝图元信息，不自动计入数值网格；金属接触及横向图形不作为均匀外延层。"
+      ],
+      "limitations": [
+        "仅用于结构编辑；未建模材料常数、应变、缺陷、光场及器件输运，不能计算效率、增益、击穿或暗电流。"
+      ],
+      "source_ids": [
+        "led2013"
+      ]
+    },
+    {
+      "id": "gaox_double_drift",
+      "name": "β-Ga₂O₃双漂移层SBD架构",
+      "family": "氧化镓",
+      "device": "SBD",
+      "description": "从衬底侧向表面按+z排列的功能层蓝图；未知尺寸、组分和掺杂保留待填。",
+      "model_scope": "structure_only",
+      "substrate": "n⁺β-Ga₂O₃",
+      "blocks": [
+        {
+          "id": "stack",
+          "label": "功能层（+z）",
+          "repeat": 1,
+          "layers": [
+            {
+              "id": "stack_l1",
+              "role": "下漂移层",
+              "material": "β-Ga₂O₃",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "stack_l2",
+              "role": "上漂移层",
+              "material": "β-Ga₂O₃",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            }
+          ]
+        }
+      ],
+      "assumptions": [
+        "这是可编辑的结构架构示例，尺寸及掺杂未从对应器件独立核实时保持空值。",
+        "衬底仅作蓝图元信息，不自动计入数值网格；金属接触及横向图形不作为均匀外延层。"
+      ],
+      "limitations": [
+        "仅用于结构编辑；未建模材料常数、应变、缺陷、光场及器件输运，不能计算效率、增益、击穿或暗电流。"
+      ],
+      "source_ids": [
+        "gaox_sbd2025"
+      ]
+    },
+    {
+      "id": "gasb_m_superlattice",
+      "name": "InAs/GaSb/AlSb M型超晶格",
+      "family": "锑化镓",
+      "device": "M型T2SL",
+      "description": "从衬底侧向表面按+z排列的功能层蓝图；未知尺寸、组分和掺杂保留待填。",
+      "model_scope": "structure_only",
+      "substrate": "GaSb",
+      "blocks": [
+        {
+          "id": "buffer",
+          "label": "缓冲",
+          "repeat": 1,
+          "layers": [
+            {
+              "id": "buffer_l1",
+              "role": "缓冲",
+              "material": "GaSb",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "id": "m_period",
+          "label": "M型周期（数量待填）",
+          "repeat": 1,
+          "layers": [
+            {
+              "id": "m_period_l1",
+              "role": "电子层",
+              "material": "InAs",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "m_period_l2",
+              "role": "空穴阱",
+              "material": "GaSb",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "m_period_l3",
+              "role": "内插势垒",
+              "material": "AlSb",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "m_period_l4",
+              "role": "空穴阱",
+              "material": "GaSb",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            }
+          ]
+        }
+      ],
+      "assumptions": [
+        "这是可编辑的结构架构示例，尺寸及掺杂未从对应器件独立核实时保持空值。",
+        "衬底仅作蓝图元信息，不自动计入数值网格；金属接触及横向图形不作为均匀外延层。"
+      ],
+      "limitations": [
+        "仅用于结构编辑；未建模材料常数、应变、缺陷、光场及器件输运，不能计算效率、增益、击穿或暗电流。"
+      ],
+      "source_ids": [
+        "t2sl_nu"
+      ]
+    },
+    {
+      "id": "gaas_dbr",
+      "name": "GaAs/AlGaAs分布布拉格反射镜",
+      "family": "砷化镓",
+      "device": "DBR",
+      "description": "镜周期与四分之一波长厚度待填；光学反射率需要独立光学模型。",
+      "model_scope": "structure_only",
+      "substrate": "GaAs",
+      "blocks": [
+        {
+          "id": "mirror",
+          "label": "反射镜周期（数量待填）",
+          "repeat": 1,
+          "layers": [
+            {
+              "id": "mirror_l1",
+              "role": "高折射率层",
+              "material": "GaAs",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "mirror_l2",
+              "role": "低折射率层",
+              "material": "AlGaAs",
+              "thickness_nm": null,
+              "composition": {
+                "Al": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            }
+          ]
+        }
+      ],
+      "assumptions": [
+        "这是可编辑的结构架构示例，尺寸及掺杂未从对应器件独立核实时保持空值。",
+        "衬底仅作蓝图元信息，不自动计入数值网格；金属接触及横向图形不作为均匀外延层。"
+      ],
+      "limitations": [
+        "仅用于结构编辑；未建模材料常数、应变、缺陷、光场及器件输运，不能计算效率、增益、击穿或暗电流。"
+      ],
+      "source_ids": [
+        "vcsel2014"
+      ]
+    },
+    {
+      "id": "inp_graded_pd",
+      "name": "InGaAsP渐变层宽带InGaAs/InP探测器",
+      "family": "磷化铟",
+      "device": "渐变PIN",
+      "description": "从衬底侧向表面按+z排列的功能层蓝图；未知尺寸、组分和掺杂保留待填。",
+      "model_scope": "structure_only",
+      "substrate": "InP",
+      "blocks": [
+        {
+          "id": "stack",
+          "label": "功能层（+z）",
+          "repeat": 1,
+          "layers": [
+            {
+              "id": "stack_l1",
+              "role": "n接触",
+              "material": "InP",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "stack_l2",
+              "role": "下渐变",
+              "material": "InGaAsP",
+              "thickness_nm": null,
+              "composition": {
+                "III_In": null,
+                "V_As": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": "；组分定义：III_In为III族中In摩尔分数，V_As为V族中As摩尔分数。"
+            },
+            {
+              "id": "stack_l3",
+              "role": "本征吸收",
+              "material": "InGaAs",
+              "thickness_nm": null,
+              "composition": {
+                "In": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "stack_l4",
+              "role": "p吸收",
+              "material": "InGaAs",
+              "thickness_nm": null,
+              "composition": {
+                "In": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "stack_l5",
+              "role": "上渐变",
+              "material": "InGaAsP",
+              "thickness_nm": null,
+              "composition": {
+                "III_In": null,
+                "V_As": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": "；组分定义：III_In为III族中In摩尔分数，V_As为V族中As摩尔分数。"
+            },
+            {
+              "id": "stack_l6",
+              "role": "阻挡",
+              "material": "InP",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "stack_l7",
+              "role": "窗口",
+              "material": "InAlAs",
+              "thickness_nm": null,
+              "composition": {
+                "In": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "stack_l8",
+              "role": "p接触",
+              "material": "InGaAs",
+              "thickness_nm": null,
+              "composition": {
+                "In": null
+              },
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            }
+          ]
+        }
+      ],
+      "assumptions": [
+        "这是可编辑的结构架构示例，尺寸及掺杂未从对应器件独立核实时保持空值。",
+        "衬底仅作蓝图元信息，不自动计入数值网格；金属接触及横向图形不作为均匀外延层。"
+      ],
+      "limitations": [
+        "仅用于结构编辑；未建模材料常数、应变、缺陷、光场及器件输运，不能计算效率、增益、击穿或暗电流。"
+      ],
+      "source_ids": [
+        "ingaaspd2025"
+      ]
+    },
+    {
+      "id": "gaas_pin_detector",
+      "name": "GaAs PIN概念结构",
+      "family": "GaAs",
+      "device": "PIN",
+      "substrate": "GaAs",
+      "description": "用于编辑和检查n-i-p层序的示意结构。",
+      "model_scope": "structure_only",
+      "blocks": [
+        {
+          "id": "pin",
+          "label": "功能层",
+          "repeat": 1,
+          "layers": [
+            {
+              "id": "pin-1",
+              "role": "n接触",
+              "material": "GaAs",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "pin-2",
+              "role": "本征吸收区",
+              "material": "GaAs",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "pin-3",
+              "role": "p窗口",
+              "material": "AlGaAs",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            },
+            {
+              "id": "pin-4",
+              "role": "p接触",
+              "material": "GaAs",
+              "thickness_nm": null,
+              "composition": {},
+              "donors_cm3": null,
+              "acceptors_cm3": null,
+              "interface_after": null,
+              "notes": ""
+            }
+          ]
+        }
+      ],
+      "assumptions": [
+        "层序为示例设计，各层尺寸与组分待指定。"
+      ],
+      "limitations": [
+        "参考文献用于说明GaAs/AlGaAs探测材料体系。"
+      ],
+      "source_ids": [
+        "nist2024"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,767 @@
+[
+  {
+    "barrier_nm": 1.0,
+    "e1_ev": 1.4540486543773552,
+    "e2_ev": 1.477367473628549,
+    "splitting_mev": 23.318819251193723,
+    "input_snapshot": {
+      "schema_version": "1.0",
+      "id": "8d23365f-13cb-463a-9586-545d02b4ce74",
+      "name": "对称双量子阱",
+      "revision": 1,
+      "created_at": "2000-01-01T00:00:00+00:00",
+      "updated_at": "2000-01-01T00:00:00+00:00",
+      "structure": {
+        "substrate": "GaAs (001)",
+        "layers": [
+          {
+            "id": "0169bcb6-959b-4d23-838c-ec1c34b737d1",
+            "material": "AlGaAs",
+            "composition_definition": "Al_xGa_(1-x)As；x为III族Al占位分数",
+            "al_fraction": 0.3,
+            "thickness_nm": 20.0,
+            "doping_type": "none",
+            "doping_cm3": null,
+            "crystal_phase": "zincblende",
+            "orientation": "001",
+            "strain": "ignored",
+            "locked": false,
+            "notes": "",
+            "source": "manual"
+          },
+          {
+            "id": "de04f500-35de-4fa6-88bc-28feab5db05b",
+            "material": "GaAs",
+            "composition_definition": "Al_xGa_(1-x)As；x为III族Al占位分数",
+            "al_fraction": 0,
+            "thickness_nm": 8.0,
+            "doping_type": "none",
+            "doping_cm3": null,
+            "crystal_phase": "zincblende",
+            "orientation": "001",
+            "strain": "ignored",
+            "locked": false,
+            "notes": "",
+            "source": "manual"
+          },
+          {
+            "id": "e2e3c843-23e1-4d4b-b923-7b4e6c0e7c94",
+            "material": "AlGaAs",
+            "composition_definition": "Al_xGa_(1-x)As；x为III族Al占位分数",
+            "al_fraction": 0.3,
+            "thickness_nm": 1.0,
+            "doping_type": "none",
+            "doping_cm3": null,
+            "crystal_phase": "zincblende",
+            "orientation": "001",
+            "strain": "ignored",
+            "locked": false,
+            "notes": "",
+            "source": "manual"
+          },
+          {
+            "id": "a73a3959-50e9-4321-8846-dbda55bf3864",
+            "material": "GaAs",
+            "composition_definition": "Al_xGa_(1-x)As；x为III族Al占位分数",
+            "al_fraction": 0,
+            "thickness_nm": 8.0,
+            "doping_type": "none",
+            "doping_cm3": null,
+            "crystal_phase": "zincblende",
+            "orientation": "001",
+            "strain": "ignored",
+            "locked": false,
+            "notes": "",
+            "source": "manual"
+          },
+          {
+            "id": "4be53307-41c5-4afc-a521-d5d496d48009",
+            "material": "AlGaAs",
+            "composition_definition": "Al_xGa_(1-x)As；x为III族Al占位分数",
+            "al_fraction": 0.3,
+            "thickness_nm": 20.0,
+            "doping_type": "none",
+            "doping_cm3": null,
+            "crystal_phase": "zincblende",
+            "orientation": "001",
+            "strain": "ignored",
+            "locked": false,
+            "notes": "",
+            "source": "manual"
+          }
+        ]
+      },
+      "target": {
+        "calibrated": true,
+        "well_count": 2,
+        "width_nm": 8.0,
+        "barrier_ev": 0.24,
+        "transition_ev": null,
+        "points": [],
+        "notes": "人工设定目标，不是计算结果"
+      },
+      "config": {
+        "temperature_k": 300,
+        "dz_nm": 0.1,
+        "states": 6,
+        "heavy_holes": true,
+        "refine_check": true,
+        "energy_shift_ev": 0,
+        "random_seed": 0,
+        "timeout_seconds": 120
+      },
+      "boundary": {
+        "type": "dirichlet",
+        "bias_v": 0,
+        "ignore_doping": false,
+        "domain_assumption": "有限计算域两端波函数为0；衬底不进入网格"
+      },
+      "sketch": {
+        "input_type": "unknown",
+        "calibrated": false,
+        "image_data": null,
+        "fields": [],
+        "alternatives": [],
+        "calibration": {},
+        "relative_points": []
+      },
+      "provenance": [],
+      "experiments": [],
+      "assumptions": [
+        "未自洽；不含电荷反馈",
+        "忽略微小失配应变",
+        "无偏压；300K"
+      ]
+    },
+    "diagnostics": {
+      "actual_dz_nm": 0.1,
+      "grid_points": 571,
+      "effective_interfaces_nm": [
+        19.950000000000003,
+        27.950000000000003,
+        28.950000000000003,
+        36.95
+      ],
+      "interface_snap_max_nm": 0.04999999999999716,
+      "normalization_error": 6.661338147750939e-16,
+      "refinement_delta_ev": 2.830888639149265e-05,
+      "numerically_converged": true,
+      "model_applicable": true,
+      "experimentally_calibrated": false,
+      "requested_states": 6,
+      "bound_state_count_complete": true
+    }
+  },
+  {
+    "barrier_nm": 2.0,
+    "e1_ev": 1.4605731402251143,
+    "e2_ev": 1.4725727885317288,
+    "splitting_mev": 11.999648306614485,
+    "input_snapshot": {
+      "schema_version": "1.0",
+      "id": "70cefdb5-9819-4471-9562-e8ed7a7d7b71",
+      "name": "对称双量子阱",
+      "revision": 1,
+      "created_at": "2000-01-01T00:00:00+00:00",
+      "updated_at": "2000-01-01T00:00:00+00:00",
+      "structure": {
+        "substrate": "GaAs (001)",
+        "layers": [
+          {
+            "id": "f15af078-0926-4c31-89ac-9b2df5d6466a",
+            "material": "AlGaAs",
+            "composition_definition": "Al_xGa_(1-x)As；x为III族Al占位分数",
+            "al_fraction": 0.3,
+            "thickness_nm": 20.0,
+            "doping_type": "none",
+            "doping_cm3": null,
+            "crystal_phase": "zincblende",
+            "orientation": "001",
+            "strain": "ignored",
+            "locked": false,
+            "notes": "",
+            "source": "manual"
+          },
+          {
+            "id": "9a25b172-e25e-45a3-900f-5549b17e9c5e",
+            "material": "GaAs",
+            "composition_definition": "Al_xGa_(1-x)As；x为III族Al占位分数",
+            "al_fraction": 0,
+            "thickness_nm": 8.0,
+            "doping_type": "none",
+            "doping_cm3": null,
+            "crystal_phase": "zincblende",
+            "orientation": "001",
+            "strain": "ignored",
+            "locked": false,
+            "notes": "",
+            "source": "manual"
+          },
+          {
+            "id": "7a834a43-76f0-441d-91f6-60927c2a08d9",
+            "material": "AlGaAs",
+            "composition_definition": "Al_xGa_(1-x)As；x为III族Al占位分数",
+            "al_fraction": 0.3,
+            "thickness_nm": 2.0,
+            "doping_type": "none",
+            "doping_cm3": null,
+            "crystal_phase": "zincblende",
+            "orientation": "001",
+            "strain": "ignored",
+            "locked": false,
+            "notes": "",
+            "source": "manual"
+          },
+          {
+            "id": "7d81bf66-b64f-477f-9ee9-31b57f202b95",
+            "material": "GaAs",
+            "composition_definition": "Al_xGa_(1-x)As；x为III族Al占位分数",
+            "al_fraction": 0,
+            "thickness_nm": 8.0,
+            "doping_type": "none",
+            "doping_cm3": null,
+            "crystal_phase": "zincblende",
+            "orientation": "001",
+            "strain": "ignored",
+            "locked": false,
+            "notes": "",
+            "source": "manual"
+          },
+          {
+            "id": "438f9473-894f-4e7e-b75a-97395a36ef1a",
+            "material": "AlGaAs",
+            "composition_definition": "Al_xGa_(1-x)As；x为III族Al占位分数",
+            "al_fraction": 0.3,
+            "thickness_nm": 20.0,
+            "doping_type": "none",
+            "doping_cm3": null,
+            "crystal_phase": "zincblende",
+            "orientation": "001",
+            "strain": "ignored",
+            "locked": false,
+            "notes": "",
+            "source": "manual"
+          }
+        ]
+      },
+      "target": {
+        "calibrated": true,
+        "well_count": 2,
+        "width_nm": 8.0,
+        "barrier_ev": 0.24,
+        "transition_ev": null,
+        "points": [],
+        "notes": "人工设定目标，不是计算结果"
+      },
+      "config": {
+        "temperature_k": 300,
+        "dz_nm": 0.1,
+        "states": 6,
+        "heavy_holes": true,
+        "refine_check": true,
+        "energy_shift_ev": 0,
+        "random_seed": 0,
+        "timeout_seconds": 120
+      },
+      "boundary": {
+        "type": "dirichlet",
+        "bias_v": 0,
+        "ignore_doping": false,
+        "domain_assumption": "有限计算域两端波函数为0；衬底不进入网格"
+      },
+      "sketch": {
+        "input_type": "unknown",
+        "calibrated": false,
+        "image_data": null,
+        "fields": [],
+        "alternatives": [],
+        "calibration": {},
+        "relative_points": []
+      },
+      "provenance": [],
+      "experiments": [],
+      "assumptions": [
+        "未自洽；不含电荷反馈",
+        "忽略微小失配应变",
+        "无偏压；300K"
+      ]
+    },
+    "diagnostics": {
+      "actual_dz_nm": 0.1,
+      "grid_points": 581,
+      "effective_interfaces_nm": [
+        19.950000000000003,
+        27.950000000000003,
+        29.950000000000003,
+        37.95
+      ],
+      "interface_snap_max_nm": 0.04999999999999716,
+      "normalization_error": 6.661338147750939e-16,
+      "refinement_delta_ev": 2.9549799633876717e-05,
+      "numerically_converged": true,
+      "model_applicable": true,
+      "experimentally_calibrated": false,
+      "requested_states": 6,
+      "bound_state_count_complete": true
+    }
+  },
+  {
+    "barrier_nm": 3.0,
+    "e1_ev": 1.4636792013996014,
+    "e2_ev": 1.4698385549836588,
+    "splitting_mev": 6.159353584057392,
+    "input_snapshot": {
+      "schema_version": "1.0",
+      "id": "93c1a121-b4b5-497e-b37d-1e95171e760a",
+      "name": "对称双量子阱",
+      "revision": 1,
+      "created_at": "2000-01-01T00:00:00+00:00",
+      "updated_at": "2000-01-01T00:00:00+00:00",
+      "structure": {
+        "substrate": "GaAs (001)",
+        "layers": [
+          {
+            "id": "1a103401-47a6-4734-a568-df6fd67d7c0e",
+            "material": "AlGaAs",
+            "composition_definition": "Al_xGa_(1-x)As；x为III族Al占位分数",
+            "al_fraction": 0.3,
+            "thickness_nm": 20.0,
+            "doping_type": "none",
+            "doping_cm3": null,
+            "crystal_phase": "zincblende",
+            "orientation": "001",
+            "strain": "ignored",
+            "locked": false,
+            "notes": "",
+            "source": "manual"
+          },
+          {
+            "id": "998c0973-0387-4727-b9df-698abcea5730",
+            "material": "GaAs",
+            "composition_definition": "Al_xGa_(1-x)As；x为III族Al占位分数",
+            "al_fraction": 0,
+            "thickness_nm": 8.0,
+            "doping_type": "none",
+            "doping_cm3": null,
+            "crystal_phase": "zincblende",
+            "orientation": "001",
+            "strain": "ignored",
+            "locked": false,
+            "notes": "",
+            "source": "manual"
+          },
+          {
+            "id": "2819fe45-ffc5-4b04-8c90-61f18edbc608",
+            "material": "AlGaAs",
+            "composition_definition": "Al_xGa_(1-x)As；x为III族Al占位分数",
+            "al_fraction": 0.3,
+            "thickness_nm": 3.0,
+            "doping_type": "none",
+            "doping_cm3": null,
+            "crystal_phase": "zincblende",
+            "orientation": "001",
+            "strain": "ignored",
+            "locked": false,
+            "notes": "",
+            "source": "manual"
+          },
+          {
+            "id": "b28fcdc3-7af6-42b8-98a3-16fa27fb04c4",
+            "material": "GaAs",
+            "composition_definition": "Al_xGa_(1-x)As；x为III族Al占位分数",
+            "al_fraction": 0,
+            "thickness_nm": 8.0,
+            "doping_type": "none",
+            "doping_cm3": null,
+            "crystal_phase": "zincblende",
+            "orientation": "001",
+            "strain": "ignored",
+            "locked": false,
+            "notes": "",
+            "source": "manual"
+          },
+          {
+            "id": "07361c2f-c2b2-4393-90a3-d241abf78560",
+            "material": "AlGaAs",
+            "composition_definition": "Al_xGa_(1-x)As；x为III族Al占位分数",
+            "al_fraction": 0.3,
+            "thickness_nm": 20.0,
+            "doping_type": "none",
+            "doping_cm3": null,
+            "crystal_phase": "zincblende",
+            "orientation": "001",
+            "strain": "ignored",
+            "locked": false,
+            "notes": "",
+            "source": "manual"
+          }
+        ]
+      },
+      "target": {
+        "calibrated": true,
+        "well_count": 2,
+        "width_nm": 8.0,
+        "barrier_ev": 0.24,
+        "transition_ev": null,
+        "points": [],
+        "notes": "人工设定目标，不是计算结果"
+      },
+      "config": {
+        "temperature_k": 300,
+        "dz_nm": 0.1,
+        "states": 6,
+        "heavy_holes": true,
+        "refine_check": true,
+        "energy_shift_ev": 0,
+        "random_seed": 0,
+        "timeout_seconds": 120
+      },
+      "boundary": {
+        "type": "dirichlet",
+        "bias_v": 0,
+        "ignore_doping": false,
+        "domain_assumption": "有限计算域两端波函数为0；衬底不进入网格"
+      },
+      "sketch": {
+        "input_type": "unknown",
+        "calibrated": false,
+        "image_data": null,
+        "fields": [],
+        "alternatives": [],
+        "calibration": {},
+        "relative_points": []
+      },
+      "provenance": [],
+      "experiments": [],
+      "assumptions": [
+        "未自洽；不含电荷反馈",
+        "忽略微小失配应变",
+        "无偏压；300K"
+      ]
+    },
+    "diagnostics": {
+      "actual_dz_nm": 0.1,
+      "grid_points": 591,
+      "effective_interfaces_nm": [
+        19.950000000000003,
+        27.950000000000003,
+        30.950000000000003,
+        38.95
+      ],
+      "interface_snap_max_nm": 0.04999999999999716,
+      "normalization_error": 6.661338147750939e-16,
+      "refinement_delta_ev": 3.0298172075671204e-05,
+      "numerically_converged": true,
+      "model_applicable": true,
+      "experimentally_calibrated": false,
+      "requested_states": 6,
+      "bound_state_count_complete": true
+    }
+  },
+  {
+    "barrier_nm": 5.0,
+    "e1_ev": 1.4659938700535635,
+    "e2_ev": 1.4676109036821536,
+    "splitting_mev": 1.6170336285901143,
+    "input_snapshot": {
+      "schema_version": "1.0",
+      "id": "5b11b262-5cf4-4b28-b9ea-bf589292f45f",
+      "name": "对称双量子阱",
+      "revision": 1,
+      "created_at": "2000-01-01T00:00:00+00:00",
+      "updated_at": "2000-01-01T00:00:00+00:00",
+      "structure": {
+        "substrate": "GaAs (001)",
+        "layers": [
+          {
+            "id": "8669da49-9fda-4732-bac3-380472545e34",
+            "material": "AlGaAs",
+            "composition_definition": "Al_xGa_(1-x)As；x为III族Al占位分数",
+            "al_fraction": 0.3,
+            "thickness_nm": 20.0,
+            "doping_type": "none",
+            "doping_cm3": null,
+            "crystal_phase": "zincblende",
+            "orientation": "001",
+            "strain": "ignored",
+            "locked": false,
+            "notes": "",
+            "source": "manual"
+          },
+          {
+            "id": "e8d82f0b-b22b-4b8d-ba10-cf57a5dea0b4",
+            "material": "GaAs",
+            "composition_definition": "Al_xGa_(1-x)As；x为III族Al占位分数",
+            "al_fraction": 0,
+            "thickness_nm": 8.0,
+            "doping_type": "none",
+            "doping_cm3": null,
+            "crystal_phase": "zincblende",
+            "orientation": "001",
+            "strain": "ignored",
+            "locked": false,
+            "notes": "",
+            "source": "manual"
+          },
+          {
+            "id": "abb5c812-5a55-45d7-94e0-820af2ecb3a0",
+            "material": "AlGaAs",
+            "composition_definition": "Al_xGa_(1-x)As；x为III族Al占位分数",
+            "al_fraction": 0.3,
+            "thickness_nm": 5.0,
+            "doping_type": "none",
+            "doping_cm3": null,
+            "crystal_phase": "zincblende",
+            "orientation": "001",
+            "strain": "ignored",
+            "locked": false,
+            "notes": "",
+            "source": "manual"
+          },
+          {
+            "id": "a64fc912-72dd-4a22-b7cd-bf3d085515aa",
+            "material": "GaAs",
+            "composition_definition": "Al_xGa_(1-x)As；x为III族Al占位分数",
+            "al_fraction": 0,
+            "thickness_nm": 8.0,
+            "doping_type": "none",
+            "doping_cm3": null,
+            "crystal_phase": "zincblende",
+            "orientation": "001",
+            "strain": "ignored",
+            "locked": false,
+            "notes": "",
+            "source": "manual"
+          },
+          {
+            "id": "b18a3223-b539-4444-8a73-a4ba2469bfc4",
+            "material": "AlGaAs",
+            "composition_definition": "Al_xGa_(1-x)As；x为III族Al占位分数",
+            "al_fraction": 0.3,
+            "thickness_nm": 20.0,
+            "doping_type": "none",
+            "doping_cm3": null,
+            "crystal_phase": "zincblende",
+            "orientation": "001",
+            "strain": "ignored",
+            "locked": false,
+            "notes": "",
+            "source": "manual"
+          }
+        ]
+      },
+      "target": {
+        "calibrated": true,
+        "well_count": 2,
+        "width_nm": 8.0,
+        "barrier_ev": 0.24,
+        "transition_ev": null,
+        "points": [],
+        "notes": "人工设定目标，不是计算结果"
+      },
+      "config": {
+        "temperature_k": 300,
+        "dz_nm": 0.1,
+        "states": 6,
+        "heavy_holes": true,
+        "refine_check": true,
+        "energy_shift_ev": 0,
+        "random_seed": 0,
+        "timeout_seconds": 120
+      },
+      "boundary": {
+        "type": "dirichlet",
+        "bias_v": 0,
+        "ignore_doping": false,
+        "domain_assumption": "有限计算域两端波函数为0；衬底不进入网格"
+      },
+      "sketch": {
+        "input_type": "unknown",
+        "calibrated": false,
+        "image_data": null,
+        "fields": [],
+        "alternatives": [],
+        "calibration": {},
+        "relative_points": []
+      },
+      "provenance": [],
+      "experiments": [],
+      "assumptions": [
+        "未自洽；不含电荷反馈",
+        "忽略微小失配应变",
+        "无偏压；300K"
+      ]
+    },
+    "diagnostics": {
+      "actual_dz_nm": 0.1,
+      "grid_points": 611,
+      "effective_interfaces_nm": [
+        19.950000000000003,
+        27.950000000000003,
+        32.95,
+        40.95
+      ],
+      "interface_snap_max_nm": 0.04999999999999716,
+      "normalization_error": 4.440892098500626e-16,
+      "refinement_delta_ev": 3.1333756681295455e-05,
+      "numerically_converged": true,
+      "model_applicable": true,
+      "experimentally_calibrated": false,
+      "requested_states": 6,
+      "bound_state_count_complete": true
+    }
+  },
+  {
+    "barrier_nm": 8.0,
+    "e1_ev": 1.466694636267973,
+    "e2_ev": 1.466911824879908,
+    "splitting_mev": 0.21718861193509298,
+    "input_snapshot": {
+      "schema_version": "1.0",
+      "id": "43f3b66a-1763-4bcb-b127-4c08e851dfe9",
+      "name": "对称双量子阱",
+      "revision": 1,
+      "created_at": "2000-01-01T00:00:00+00:00",
+      "updated_at": "2000-01-01T00:00:00+00:00",
+      "structure": {
+        "substrate": "GaAs (001)",
+        "layers": [
+          {
+            "id": "bf46c3ca-f98c-4e03-9858-e8ee04564d85",
+            "material": "AlGaAs",
+            "composition_definition": "Al_xGa_(1-x)As；x为III族Al占位分数",
+            "al_fraction": 0.3,
+            "thickness_nm": 20.0,
+            "doping_type": "none",
+            "doping_cm3": null,
+            "crystal_phase": "zincblende",
+            "orientation": "001",
+            "strain": "ignored",
+            "locked": false,
+            "notes": "",
+            "source": "manual"
+          },
+          {
+            "id": "cd46d80d-47ca-4665-90a5-1f94727ee555",
+            "material": "GaAs",
+            "composition_definition": "Al_xGa_(1-x)As；x为III族Al占位分数",
+            "al_fraction": 0,
+            "thickness_nm": 8.0,
+            "doping_type": "none",
+            "doping_cm3": null,
+            "crystal_phase": "zincblende",
+            "orientation": "001",
+            "strain": "ignored",
+            "locked": false,
+            "notes": "",
+            "source": "manual"
+          },
+          {
+            "id": "01e95809-4855-466e-bc22-aa95cb2d079c",
+            "material": "AlGaAs",
+            "composition_definition": "Al_xGa_(1-x)As；x为III族Al占位分数",
+            "al_fraction": 0.3,
+            "thickness_nm": 8.0,
+            "doping_type": "none",
+            "doping_cm3": null,
+            "crystal_phase": "zincblende",
+            "orientation": "001",
+            "strain": "ignored",
+            "locked": false,
+            "notes": "",
+            "source": "manual"
+          },
+          {
+            "id": "2c0c552a-a243-4733-aac3-d6e9f5da76eb",
+            "material": "GaAs",
+            "composition_definition": "Al_xGa_(1-x)As；x为III族Al占位分数",
+            "al_fraction": 0,
+            "thickness_nm": 8.0,
+            "doping_type": "none",
+            "doping_cm3": null,
+            "crystal_phase": "zincblende",
+            "orientation": "001",
+            "strain": "ignored",
+            "locked": false,
+            "notes": "",
+            "source": "manual"
+          },
+          {
+            "id": "336ce764-8bb1-4f15-a7d4-543782c89430",
+            "material": "AlGaAs",
+            "composition_definition": "Al_xGa_(1-x)As；x为III族Al占位分数",
+            "al_fraction": 0.3,
+            "thickness_nm": 20.0,
+            "doping_type": "none",
+            "doping_cm3": null,
+            "crystal_phase": "zincblende",
+            "orientation": "001",
+            "strain": "ignored",
+            "locked": false,
+            "notes": "",
+            "source": "manual"
+          }
+        ]
+      },
+      "target": {
+        "calibrated": true,
+        "well_count": 2,
+        "width_nm": 8.0,
+        "barrier_ev": 0.24,
+        "transition_ev": null,
+        "points": [],
+        "notes": "人工设定目标，不是计算结果"
+      },
+      "config": {
+        "temperature_k": 300,
+        "dz_nm": 0.1,
+        "states": 6,
+        "heavy_holes": true,
+        "refine_check": true,
+        "energy_shift_ev": 0,
+        "random_seed": 0,
+        "timeout_seconds": 120
+      },
+      "boundary": {
+        "type": "dirichlet",
+        "bias_v": 0,
+        "ignore_doping": false,
+        "domain_assumption": "有限计算域两端波函数为0；衬底不进入网格"
+      },
+      "sketch": {
+        "input_type": "unknown",
+        "calibrated": false,
+        "image_data": null,
+        "fields": [],
+        "alternatives": [],
+        "calibration": {},
+        "relative_points": []
+      },
+      "provenance": [],
+      "experiments": [],
+      "assumptions": [
+        "未自洽；不含电荷反馈",
+        "忽略微小失配应变",
+        "无偏压；300K"
+      ]
+    },
+    "diagnostics": {
+      "actual_dz_nm": 0.1,
+      "grid_points": 641,
+      "effective_interfaces_nm": [
+        19.950000000000003,
+        27.950000000000003,
+        35.95,
+        43.95
+      ],
+      "interface_snap_max_nm": 0.04999999999999716,
+      "normalization_error": 4.440892098500626e-16,
+      "refinement_delta_ev": 3.2396269062928695e-05,
+      "numerically_converged": true,
+      "model_applicable": true,
+      "experimentally_calibrated": false,
+      "requested_states": 6,
+      "bound_state_count_complete": true
+    }
+  }
+]

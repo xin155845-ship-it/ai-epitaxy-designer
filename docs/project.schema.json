@@ -1,0 +1,954 @@
+{
+  "$defs": {
+    "BoundaryConditions": {
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "const": "dirichlet",
+          "default": "dirichlet",
+          "title": "Type",
+          "type": "string"
+        },
+        "bias_v": {
+          "default": 0,
+          "title": "Bias V",
+          "type": "number"
+        },
+        "ignore_doping": {
+          "default": false,
+          "title": "Ignore Doping",
+          "type": "boolean"
+        },
+        "domain_assumption": {
+          "default": "有限计算域两端波函数为0；衬底不进入网格",
+          "title": "Domain Assumption",
+          "type": "string"
+        }
+      },
+      "title": "BoundaryConditions",
+      "type": "object"
+    },
+    "ElectrostaticConfig": {
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "default": "band_edges",
+          "enum": [
+            "band_edges",
+            "external_potential",
+            "equilibrium_sp"
+          ],
+          "title": "Mode",
+          "type": "string"
+        },
+        "left_boundary": {
+          "$ref": "#/$defs/PotentialBoundary"
+        },
+        "right_boundary": {
+          "$ref": "#/$defs/PotentialBoundary"
+        },
+        "fermi_mode": {
+          "default": "fixed_fermi",
+          "enum": [
+            "fixed_fermi",
+            "fixed_sheet_density"
+          ],
+          "title": "Fermi Mode",
+          "type": "string"
+        },
+        "fermi_level_ev": {
+          "default": 1.42,
+          "title": "Fermi Level Ev",
+          "type": "number"
+        },
+        "sheet_density_cm2": {
+          "default": 100000000000.0,
+          "minimum": 0,
+          "title": "Sheet Density Cm2",
+          "type": "number"
+        },
+        "max_iterations": {
+          "default": 200,
+          "maximum": 1000,
+          "minimum": 10,
+          "title": "Max Iterations",
+          "type": "integer"
+        },
+        "potential_tolerance_v": {
+          "default": 1e-05,
+          "exclusiveMinimum": 0,
+          "title": "Potential Tolerance V",
+          "type": "number"
+        },
+        "density_tolerance": {
+          "default": 0.0001,
+          "exclusiveMinimum": 0,
+          "title": "Density Tolerance",
+          "type": "number"
+        },
+        "mixing": {
+          "default": 0.15,
+          "exclusiveMinimum": 0,
+          "maximum": 1,
+          "title": "Mixing",
+          "type": "number"
+        },
+        "max_states": {
+          "default": 256,
+          "maximum": 512,
+          "minimum": 16,
+          "title": "Max States",
+          "type": "integer"
+        }
+      },
+      "title": "ElectrostaticConfig",
+      "type": "object"
+    },
+    "EpitaxyStructure": {
+      "additionalProperties": false,
+      "properties": {
+        "substrate": {
+          "default": "GaAs (001)",
+          "title": "Substrate",
+          "type": "string"
+        },
+        "layers": {
+          "items": {
+            "$ref": "#/$defs/Layer"
+          },
+          "maxItems": 81,
+          "minItems": 1,
+          "title": "Layers",
+          "type": "array"
+        }
+      },
+      "title": "EpitaxyStructure",
+      "type": "object"
+    },
+    "ExperimentRecord": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "sample_id": {
+          "maxLength": 100,
+          "title": "Sample Id",
+          "type": "string"
+        },
+        "measurement": {
+          "maxLength": 100,
+          "title": "Measurement",
+          "type": "string"
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Value"
+        },
+        "unit": {
+          "default": "",
+          "title": "Unit",
+          "type": "string"
+        },
+        "conditions": {
+          "default": "",
+          "title": "Conditions",
+          "type": "string"
+        },
+        "notes": {
+          "default": "",
+          "title": "Notes",
+          "type": "string"
+        },
+        "structure_snapshot": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/EpitaxyStructure"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "sample_id",
+        "measurement"
+      ],
+      "title": "ExperimentRecord",
+      "type": "object"
+    },
+    "InterfaceParameters": {
+      "additionalProperties": false,
+      "properties": {
+        "left_layer_id": {
+          "maxLength": 80,
+          "minLength": 1,
+          "title": "Left Layer Id",
+          "type": "string"
+        },
+        "right_layer_id": {
+          "maxLength": 80,
+          "minLength": 1,
+          "title": "Right Layer Id",
+          "type": "string"
+        },
+        "sheet_density_cm2": {
+          "default": 0,
+          "title": "Sheet Density Cm2",
+          "type": "number"
+        },
+        "grading_width_nm": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Grading Width Nm",
+          "type": "number"
+        },
+        "source": {
+          "default": "manual",
+          "title": "Source",
+          "type": "string"
+        },
+        "notes": {
+          "default": "",
+          "maxLength": 2000,
+          "title": "Notes",
+          "type": "string"
+        }
+      },
+      "required": [
+        "left_layer_id",
+        "right_layer_id"
+      ],
+      "title": "InterfaceParameters",
+      "type": "object"
+    },
+    "Layer": {
+      "additionalProperties": false,
+      "properties": {
+        "period": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PeriodMember"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "x-omit-if-none": true
+        },
+        "id": {
+          "maxLength": 80,
+          "title": "Id",
+          "type": "string"
+        },
+        "material": {
+          "default": "GaAs",
+          "enum": [
+            "GaAs",
+            "AlGaAs",
+            "InGaAs",
+            "InAlAs",
+            "InP",
+            "GaN",
+            "AlGaN"
+          ],
+          "title": "Material",
+          "type": "string"
+        },
+        "composition_definition": {
+          "default": "Al_xGa_(1-x)As；x为III族Al占位分数",
+          "title": "Composition Definition",
+          "type": "string"
+        },
+        "al_fraction": {
+          "default": 0,
+          "maximum": 0.35,
+          "minimum": 0,
+          "title": "Al Fraction",
+          "type": "number"
+        },
+        "thickness_nm": {
+          "default": 8,
+          "maximum": 200,
+          "minimum": 0.2,
+          "title": "Thickness Nm",
+          "type": "number"
+        },
+        "doping_type": {
+          "default": "none",
+          "enum": [
+            "none",
+            "n",
+            "p"
+          ],
+          "title": "Doping Type",
+          "type": "string"
+        },
+        "doping_cm3": {
+          "anyOf": [
+            {
+              "maximum": 1e+21,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Doping Cm3"
+        },
+        "donors_cm3": {
+          "default": 0,
+          "maximum": 1e+21,
+          "minimum": 0,
+          "title": "Donors Cm3",
+          "type": "number"
+        },
+        "acceptors_cm3": {
+          "default": 0,
+          "maximum": 1e+21,
+          "minimum": 0,
+          "title": "Acceptors Cm3",
+          "type": "number"
+        },
+        "crystal_phase": {
+          "default": "zincblende",
+          "title": "Crystal Phase",
+          "type": "string"
+        },
+        "orientation": {
+          "default": "001",
+          "title": "Orientation",
+          "type": "string"
+        },
+        "strain": {
+          "default": "ignored",
+          "enum": [
+            "ignored",
+            "relaxed",
+            "strained"
+          ],
+          "title": "Strain",
+          "type": "string"
+        },
+        "locked": {
+          "default": false,
+          "title": "Locked",
+          "type": "boolean"
+        },
+        "notes": {
+          "default": "",
+          "maxLength": 2000,
+          "title": "Notes",
+          "type": "string"
+        },
+        "source": {
+          "default": "manual",
+          "title": "Source",
+          "type": "string"
+        }
+      },
+      "title": "Layer",
+      "type": "object"
+    },
+    "PeriodMember": {
+      "additionalProperties": false,
+      "properties": {
+        "block": {
+          "maxLength": 80,
+          "minLength": 1,
+          "title": "Block",
+          "type": "string"
+        },
+        "cycle": {
+          "maximum": 1000,
+          "minimum": 1,
+          "title": "Cycle",
+          "type": "integer"
+        },
+        "slot": {
+          "maximum": 1000,
+          "minimum": 1,
+          "title": "Slot",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "block",
+        "cycle",
+        "slot"
+      ],
+      "title": "PeriodMember",
+      "type": "object"
+    },
+    "PotentialBoundary": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "default": "potential",
+          "enum": [
+            "potential",
+            "displacement"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "value": {
+          "default": 0,
+          "title": "Value",
+          "type": "number"
+        }
+      },
+      "title": "PotentialBoundary",
+      "type": "object"
+    },
+    "ProvenanceRecord": {
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Value"
+        },
+        "unit": {
+          "default": "",
+          "title": "Unit",
+          "type": "string"
+        },
+        "origin": {
+          "default": "manual",
+          "enum": [
+            "manual",
+            "image",
+            "literature",
+            "estimate",
+            "ai",
+            "solver"
+          ],
+          "title": "Origin",
+          "type": "string"
+        },
+        "source_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Id"
+        },
+        "temperature_k": {
+          "default": [
+            300,
+            300
+          ],
+          "maxItems": 2,
+          "minItems": 2,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "title": "Temperature K",
+          "type": "array"
+        },
+        "composition_range": {
+          "default": [
+            0,
+            0.35
+          ],
+          "maxItems": 2,
+          "minItems": 2,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "title": "Composition Range",
+          "type": "array"
+        },
+        "uncertainty": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Uncertainty"
+        },
+        "verification_status": {
+          "default": "来源可追溯，未实验校准",
+          "title": "Verification Status",
+          "type": "string"
+        }
+      },
+      "title": "ProvenanceRecord",
+      "type": "object"
+    },
+    "SimulationConfig": {
+      "additionalProperties": false,
+      "properties": {
+        "grid_scheme": {
+          "default": "legacy_uniform",
+          "enum": [
+            "legacy_uniform",
+            "aligned_fv"
+          ],
+          "title": "Grid Scheme",
+          "type": "string"
+        },
+        "domain_check": {
+          "default": false,
+          "title": "Domain Check",
+          "type": "boolean"
+        },
+        "domain_extension_nm": {
+          "default": 10,
+          "exclusiveMinimum": 0,
+          "maximum": 50,
+          "title": "Domain Extension Nm",
+          "type": "number"
+        },
+        "grid_tolerance_ev": {
+          "default": 0.001,
+          "exclusiveMinimum": 0,
+          "maximum": 0.1,
+          "title": "Grid Tolerance Ev",
+          "type": "number"
+        },
+        "domain_tolerance_ev": {
+          "default": 0.0001,
+          "exclusiveMinimum": 0,
+          "maximum": 0.1,
+          "title": "Domain Tolerance Ev",
+          "type": "number"
+        },
+        "boundary_probability_limit": {
+          "default": 0.0001,
+          "exclusiveMinimum": 0,
+          "maximum": 0.1,
+          "title": "Boundary Probability Limit",
+          "type": "number"
+        },
+        "temperature_k": {
+          "default": 300,
+          "title": "Temperature K",
+          "type": "number"
+        },
+        "dz_nm": {
+          "default": 0.1,
+          "maximum": 0.5,
+          "minimum": 0.02,
+          "title": "Dz Nm",
+          "type": "number"
+        },
+        "states": {
+          "default": 6,
+          "maximum": 16,
+          "minimum": 1,
+          "title": "States",
+          "type": "integer"
+        },
+        "heavy_holes": {
+          "default": true,
+          "title": "Heavy Holes",
+          "type": "boolean"
+        },
+        "refine_check": {
+          "default": true,
+          "title": "Refine Check",
+          "type": "boolean"
+        },
+        "energy_shift_ev": {
+          "default": 0,
+          "maximum": 10,
+          "minimum": -10,
+          "title": "Energy Shift Ev",
+          "type": "number"
+        },
+        "random_seed": {
+          "default": 0,
+          "title": "Random Seed",
+          "type": "integer"
+        },
+        "timeout_seconds": {
+          "default": 120,
+          "maximum": 300,
+          "minimum": 1,
+          "title": "Timeout Seconds",
+          "type": "integer"
+        }
+      },
+      "title": "SimulationConfig",
+      "type": "object"
+    },
+    "SketchField": {
+      "additionalProperties": false,
+      "properties": {
+        "role": {
+          "title": "Role",
+          "type": "string"
+        },
+        "raw_text": {
+          "title": "Raw Text",
+          "type": "string"
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Value"
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Unit"
+        },
+        "region": {
+          "anyOf": [
+            {
+              "maxItems": 4,
+              "minItems": 4,
+              "prefixItems": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Region"
+        },
+        "method": {
+          "default": "manual",
+          "title": "Method",
+          "type": "string"
+        },
+        "confidence_description": {
+          "default": "待人工确认；非校准概率",
+          "title": "Confidence Description",
+          "type": "string"
+        },
+        "confirmed": {
+          "default": false,
+          "title": "Confirmed",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "role",
+        "raw_text"
+      ],
+      "title": "SketchField",
+      "type": "object"
+    },
+    "SketchInterpretation": {
+      "additionalProperties": false,
+      "properties": {
+        "input_type": {
+          "default": "unknown",
+          "enum": [
+            "band",
+            "layers",
+            "unknown"
+          ],
+          "title": "Input Type",
+          "type": "string"
+        },
+        "calibrated": {
+          "default": false,
+          "title": "Calibrated",
+          "type": "boolean"
+        },
+        "image_data": {
+          "anyOf": [
+            {
+              "maxLength": 12000000,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Image Data"
+        },
+        "fields": {
+          "items": {
+            "$ref": "#/$defs/SketchField"
+          },
+          "maxItems": 100,
+          "title": "Fields",
+          "type": "array"
+        },
+        "alternatives": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 20,
+          "title": "Alternatives",
+          "type": "array"
+        },
+        "calibration": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Calibration",
+          "type": "object"
+        },
+        "relative_points": {
+          "items": {
+            "maxItems": 2,
+            "minItems": 2,
+            "prefixItems": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              }
+            ],
+            "type": "array"
+          },
+          "maxItems": 500,
+          "title": "Relative Points",
+          "type": "array"
+        }
+      },
+      "title": "SketchInterpretation",
+      "type": "object"
+    },
+    "TargetBandProfile": {
+      "additionalProperties": false,
+      "properties": {
+        "calibrated": {
+          "default": true,
+          "title": "Calibrated",
+          "type": "boolean"
+        },
+        "well_count": {
+          "default": 1,
+          "maximum": 5,
+          "minimum": 1,
+          "title": "Well Count",
+          "type": "integer"
+        },
+        "width_nm": {
+          "anyOf": [
+            {
+              "maximum": 40,
+              "minimum": 0.2,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": 8,
+          "title": "Width Nm"
+        },
+        "barrier_ev": {
+          "anyOf": [
+            {
+              "maximum": 0.5,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": 0.24,
+          "title": "Barrier Ev"
+        },
+        "transition_ev": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "maximum": 3,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Transition Ev"
+        },
+        "points": {
+          "items": {
+            "maxItems": 2,
+            "minItems": 2,
+            "prefixItems": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              }
+            ],
+            "type": "array"
+          },
+          "maxItems": 500,
+          "title": "Points",
+          "type": "array"
+        },
+        "notes": {
+          "default": "人工设定目标，不是计算结果",
+          "title": "Notes",
+          "type": "string"
+        }
+      },
+      "title": "TargetBandProfile",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.2",
+      "default": "1.2",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "material_set_id": {
+      "default": "nsm-300k-1.0",
+      "title": "Material Set Id",
+      "type": "string"
+    },
+    "id": {
+      "maxLength": 80,
+      "title": "Id",
+      "type": "string"
+    },
+    "name": {
+      "default": "GaAs / AlGaAs 单量子阱",
+      "maxLength": 150,
+      "minLength": 1,
+      "title": "Name",
+      "type": "string"
+    },
+    "revision": {
+      "default": 1,
+      "minimum": 1,
+      "title": "Revision",
+      "type": "integer"
+    },
+    "created_at": {
+      "title": "Created At",
+      "type": "string"
+    },
+    "updated_at": {
+      "title": "Updated At",
+      "type": "string"
+    },
+    "structure": {
+      "$ref": "#/$defs/EpitaxyStructure"
+    },
+    "target": {
+      "$ref": "#/$defs/TargetBandProfile"
+    },
+    "config": {
+      "$ref": "#/$defs/SimulationConfig"
+    },
+    "boundary": {
+      "$ref": "#/$defs/BoundaryConditions"
+    },
+    "electrostatics": {
+      "$ref": "#/$defs/ElectrostaticConfig"
+    },
+    "interfaces": {
+      "items": {
+        "$ref": "#/$defs/InterfaceParameters"
+      },
+      "maxItems": 80,
+      "title": "Interfaces",
+      "type": "array"
+    },
+    "sketch": {
+      "$ref": "#/$defs/SketchInterpretation"
+    },
+    "provenance": {
+      "items": {
+        "$ref": "#/$defs/ProvenanceRecord"
+      },
+      "title": "Provenance",
+      "type": "array"
+    },
+    "experiments": {
+      "items": {
+        "$ref": "#/$defs/ExperimentRecord"
+      },
+      "maxItems": 100,
+      "title": "Experiments",
+      "type": "array"
+    },
+    "assumptions": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Assumptions",
+      "type": "array"
+    }
+  },
+  "title": "Project",
+  "type": "object"
+}

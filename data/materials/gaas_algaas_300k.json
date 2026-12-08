@@ -1,0 +1,208 @@
+{
+  "version": "nsm-300k-1.0",
+  "source_id": "NSM-AlGaAs",
+  "source_urls": [
+    "https://www.ioffe.ru/SVA/NSM/Semicond/AlGaAs/basic.html",
+    "https://www.ioffe.ru/SVA/NSM/Semicond/AlGaAs/bandstr.html"
+  ],
+  "checked_at": "2026-10-27",
+  "phase": "zincblende",
+  "temperature_k": 300,
+  "al_range": [
+    0,
+    0.35
+  ],
+  "parameters": {
+    "gap0": {
+      "value": 1.424,
+      "unit": "eV",
+      "origin": "literature",
+      "source_id": "NSM-AlGaAs",
+      "temperature_k": [
+        300,
+        300
+      ],
+      "composition_range": [
+        0,
+        0.35
+      ],
+      "uncertainty": null,
+      "verification_status": "来源可追溯，未实验校准"
+    },
+    "gap_slope": {
+      "value": 1.247,
+      "unit": "eV",
+      "origin": "literature",
+      "source_id": "NSM-AlGaAs",
+      "temperature_k": [
+        300,
+        300
+      ],
+      "composition_range": [
+        0,
+        0.35
+      ],
+      "uncertainty": null,
+      "verification_status": "来源可追溯，未实验校准"
+    },
+    "ec_slope": {
+      "value": 0.79,
+      "unit": "eV",
+      "origin": "literature",
+      "source_id": "NSM-AlGaAs",
+      "temperature_k": [
+        300,
+        300
+      ],
+      "composition_range": [
+        0,
+        0.35
+      ],
+      "uncertainty": null,
+      "verification_status": "来源可追溯，未实验校准"
+    },
+    "me0": {
+      "value": 0.063,
+      "unit": "m0",
+      "origin": "literature",
+      "source_id": "NSM-AlGaAs",
+      "temperature_k": [
+        300,
+        300
+      ],
+      "composition_range": [
+        0,
+        0.35
+      ],
+      "uncertainty": null,
+      "verification_status": "来源可追溯，未实验校准"
+    },
+    "me_slope": {
+      "value": 0.083,
+      "unit": "m0",
+      "origin": "literature",
+      "source_id": "NSM-AlGaAs",
+      "temperature_k": [
+        300,
+        300
+      ],
+      "composition_range": [
+        0,
+        0.35
+      ],
+      "uncertainty": null,
+      "verification_status": "来源可追溯，未实验校准"
+    },
+    "mh0": {
+      "value": 0.51,
+      "unit": "m0",
+      "origin": "literature",
+      "source_id": "NSM-AlGaAs",
+      "temperature_k": [
+        300,
+        300
+      ],
+      "composition_range": [
+        0,
+        0.35
+      ],
+      "uncertainty": null,
+      "verification_status": "来源可追溯，未实验校准"
+    },
+    "mh_slope": {
+      "value": 0.25,
+      "unit": "m0",
+      "origin": "literature",
+      "source_id": "NSM-AlGaAs",
+      "temperature_k": [
+        300,
+        300
+      ],
+      "composition_range": [
+        0,
+        0.35
+      ],
+      "uncertainty": null,
+      "verification_status": "来源可追溯，未实验校准"
+    },
+    "a0": {
+      "value": 5.6533,
+      "unit": "angstrom",
+      "origin": "literature",
+      "source_id": "NSM-AlGaAs",
+      "temperature_k": [
+        300,
+        300
+      ],
+      "composition_range": [
+        0,
+        0.35
+      ],
+      "uncertainty": null,
+      "verification_status": "来源可追溯，未实验校准"
+    },
+    "a_slope": {
+      "value": 0.0078,
+      "unit": "angstrom",
+      "origin": "literature",
+      "source_id": "NSM-AlGaAs",
+      "temperature_k": [
+        300,
+        300
+      ],
+      "composition_range": [
+        0,
+        0.35
+      ],
+      "uncertainty": null,
+      "verification_status": "来源可追溯，未实验校准"
+    },
+    "eps0": {
+      "value": 12.9,
+      "unit": "1",
+      "origin": "literature",
+      "source_id": "NSM-AlGaAs",
+      "temperature_k": [
+        300,
+        300
+      ],
+      "composition_range": [
+        0,
+        0.35
+      ],
+      "uncertainty": null,
+      "verification_status": "来源可追溯，未实验校准"
+    },
+    "eps_slope": {
+      "value": -2.84,
+      "unit": "1",
+      "origin": "literature",
+      "source_id": "NSM-AlGaAs",
+      "temperature_k": [
+        300,
+        300
+      ],
+      "composition_range": [
+        0,
+        0.35
+      ],
+      "uncertainty": null,
+      "verification_status": "来源可追溯，未实验校准"
+    }
+  },
+  "formulas": {
+    "gap_ev": "gap0 + gap_slope*x",
+    "ec_ev": "gap0 + ec_slope*x",
+    "ev_ev": "ec_ev-gap_ev",
+    "electron_mass": "me0+me_slope*x",
+    "hh_mass": "mh0+mh_slope*x",
+    "lattice_angstrom": "a0+a_slope*x",
+    "dielectric": "eps0+eps_slope*x"
+  },
+  "limitations": [
+    "Parameters checked against NSM web tables, not original-paper errata",
+    "HH scalar mass is experimental; not a validated orientation-specific confinement mass",
+    "Ev is derived to enforce Ec-Ev=Eg; differs from rounded -0.46x by 0.003x eV",
+    "Not experimentally calibrated; no critical-thickness model"
+  ]
+}
